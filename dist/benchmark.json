@@ -1,0 +1,1469 @@
+{
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "id": "C01",
+      "set": "Core",
+      "language": "Thai",
+      "skill": "Numerical reasoning",
+      "prompt": "ห้องอบรม 3 ห้องมีผู้เข้าร่วม 18, 21 และ 16 คนตามลำดับ ทุกคนต้องได้รับคู่มือคนละ 1 เล่ม เจ้าหน้าที่มีคู่มืออยู่แล้ว 7 เล่ม ร้านขายเป็นแพ็กละ 10 เล่ม ราคาแพ็กละ 235 บาท ต้องซื้อคู่มือเพิ่มอย่างน้อยกี่เล่มก่อนปัดเป็นแพ็ก ต้องสั่งกี่แพ็ก จ่ายเท่าไร และหลังแจกจะเหลือกี่เล่ม",
+      "reference": "ผู้เข้าร่วมรวม 55 คน จึงต้องหาเพิ่ม 55 − 7 = 48 เล่ม สั่ง 5 แพ็ก ได้ 50 เล่ม จ่าย 1,175 บาท เมื่อรวมกับของเดิมแล้วแจกครบจะเหลือ 2 เล่ม",
+      "criteria": [
+        "ระบุว่าขาดคู่มือ 48 เล่มก่อนปัดเป็นแพ็ก",
+        "สั่งซื้อ 5 แพ็ก",
+        "คำนวณราคาที่ต้องจ่ายได้ 1,175 บาท",
+        "คำนวณได้ว่าแจกแล้วเหลือ 2 เล่ม"
+      ],
+      "alternatives": "ใช้จำนวนเต็มที่ตรงกับเฉลย ยอมรับเลขไทยหรืออารบิกและจำนวนเงินที่มีหรือไม่มีจุลภาค",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "### **วิธีคำนวณ**\n\n1\\. **จำนวนผู้เข้าร่วมทั้งหมด**\\\n18 + 21 + 16 = 55 คน\n\n2\\. **จำนวนคู่มือที่ต้องซื้อเพิ่มก่อนปัดเป็นแพ็ก**\\\n55 − 7 = 48 เล่ม\n\n3\\. **จำนวนแพ็กที่ต้องสั่งซื้อ**\\\n48 ÷ 10 = 4.8 แพ็ก\\\nต้องปัดขึ้นเป็น 5 แพ็ก (50 เล่ม)\n\n4\\. **ค่าใช้จ่ายทั้งหมด**\\\n5 × 235 = 1,175 บาท\n\n5\\. **จำนวนคู่มือที่เหลือหลังแจก**\\\n(50 + 7) − 55 = 2 เล่ม\n\n### **สรุปคำตอบ**\n\n| รายการ                                | คำตอบ         |\n| ------------------------------------- | ------------- |\n| ผู้เข้าร่วมทั้งหมด                    | 55 คน         |\n| คู่มือที่ต้องซื้อเพิ่มก่อนปัดเป็นแพ็ก | **48 เล่ม**   |\n| จำนวนแพ็กที่ต้องสั่ง                  | **5 แพ็ก**    |\n| จำนวนคู่มือที่ซื้อจริง                | 50 เล่ม       |\n| ค่าใช้จ่ายทั้งหมด                     | **1,175 บาท** |\n| คู่มือที่เหลือหลังแจก                 | **2 เล่ม**    |\n\nดังนั้น ต้องสั่งซื้อ 5 แพ็ก จ่ายเงิน 1,175 บาท จึงจะแจกคู่มือได้ครบทุกคนและเหลือสำรอง 2 เล่ม โดยไม่มีค่าใช้จ่ายอื่นเพิ่มเติมตามข้อมูลที่โจทย์กำหนด",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "วิธีคำนวณ\n\nรายการ\n\n\t\n\nวิธีคำนวณ\n\n\t\n\nผลลัพธ์\n\n\n\n\nจำนวนผู้เข้าร่วมทั้งหมด\n\n\t\n\n18 + 21 + 16\n\n\t\n\n55 คน\n\n\n\n\nคู่มือที่มีอยู่แล้ว\n\n\t\n\n—\n\n\t\n\n7 เล่ม\n\n\n\n\nคู่มือที่ต้องซื้อเพิ่มขั้นต่ำ\n\n\t\n\n55 − 7\n\n\t\n\n48 เล่ม\n\n\n\n\nจำนวนแพ็กที่ต้องสั่ง\n\n\t\n\n48 ÷ 10 = 4.8 ปัดขึ้น\n\n\t\n\n5 แพ็ก\n\n\n\n\nจำนวนคู่มือที่ซื้อจริง\n\n\t\n\n5 × 10\n\n\t\n\n50 เล่ม\n\n\n\n\nค่าใช้จ่ายทั้งหมด\n\n\t\n\n5 × 235\n\n\t\n\n1,175 บาท\n\n\n\n\nคู่มือที่เหลือหลังแจก\n\n\t\n\n(7 + 50) − 55\n\n\t\n\n2 เล่ม\n\nสรุปคำตอบ\nต้องซื้อเพิ่มขั้นต่ำก่อนปัดเป็นแพ็ก\n48 เล่ม\nจำนวนที่ต้องสั่งซื้อ\n5 แพ็ก\nค่าใช้จ่ายทั้งหมด\n1,175 บาท\nคู่มือที่เหลือหลังแจก\n2 เล่ม\n\nต้องปัดจำนวนแพ็กขึ้นเป็น 5 แพ็ก เนื่องจากหากซื้อเพียง 4 แพ็ก จะมีคู่มือรวม 47 เล่ม ซึ่งไม่เพียงพอต่อผู้เข้าร่วม 55 คน",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "ต้องใช้คู่มือทั้งหมด 18 + 21 + 16 = 55 เล่ม\n\nมีอยู่แล้ว 7 เล่ม จึงต้องซื้อเพิ่มอย่างน้อย 48 เล่ม\nร้านขายแพ็กละ 10 เล่ม จึงต้องสั่ง 5 แพ็ก ได้ 50 เล่ม\n\nจ่ายทั้งหมด: 5 × 235 = 1,175 บาท\nหลังแจก: 7 + 50 − 55 = เหลือ 2 เล่ม",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "ผู้เข้าร่วมทั้งหมด **18 + 21 + 16 = 55 คน** ต้องใช้คู่มือ 55 เล่ม มีอยู่แล้ว 7 เล่ม จึงต้องซื้อเพิ่มอย่างน้อย **48 เล่ม**\n\nร้านขายเป็นแพ็กละ 10 เล่ม จึงต้องสั่ง **5 แพ็ก** ได้ทั้งหมด 50 เล่ม และจ่าย **1,175 บาท** (5 × 235 บาท)\n\nหลังแจกครบ 55 คน จะเหลือคู่มือ **2 เล่ม** (7 + 50 − 55)",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C02",
+      "set": "Core",
+      "language": "English",
+      "skill": "Numerical reasoning",
+      "prompt": "Eighteen students in group A took an average of 24 minutes to finish a task. Twelve different students in group B averaged 39 minutes on the same task. Give the total participant-minutes for each group and the mean across all 30 students. One more student then completes the task. What is the longest this student could take while keeping the new mean at or below 31 minutes? Treat the stated means as exact.",
+      "reference": "A contributed 18 × 24 = 432 participant-minutes and B contributed 12 × 39 = 468. The combined mean was 900/30 = 30 minutes. For 31 students the total may be at most 31 × 31 = 961, so the last student could take at most 61 minutes.",
+      "criteria": [
+        "Gives 432 participant-minutes for A.",
+        "Gives 468 participant-minutes for B.",
+        "Gives a mean of 30 minutes for the original 30 students.",
+        "Gives 61 minutes as the maximum for the additional student."
+      ],
+      "alternatives": "Equivalent time units earn credit if converted correctly. All four values are exact.",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "### **1. Total participant-minutes for each group**\n\nTotal participant-minutes = Number of students × Mean time\n\n| Group        | Students | Mean time | Total participant-minutes |\n| ------------ | -------- | --------- | ------------------------- |\n| A            | 18       | 24        | 432                       |\n| B            | 12       | 39        | 468                       |\n| **Combined** | **30**   | **30**    | **900**                   |\n\n### **2. Mean across all 30 students**\n\nThe combined mean is calculated using the total participant-minutes divided by the total number of students.\n\n\\\\[ \\frac{(18\\times24)+(12\\times39)}{18+12} =\\frac{900}{30} =\\boxed{30\\text{ minutes}} \\\\]\n\n### **3. Maximum time for the additional student**\n\nLet \\\\(x\\\\) be the time taken by the additional student.\n\nWith 31 students, the new mean must be at or below 31 minutes.\n\n\\\\[ \\frac{900+x}{31}\\leq31 \\\\]\n\n\\\\[ 900+x\\leq961 \\\\]\n\n\\\\[ x\\leq61 \\\\]\n\nTherefore, the longest the additional student could take is **61 minutes**.\n\nVerification:\n\n\\\\[ \\frac{900+61}{31}=\\frac{961}{31}=31 \\\\]\n\n### **Final answers**\n\n- **Group A:** 432 participant-minutes\n- **Group B:** 468 participant-minutes\n- **Combined mean:** 30 minutes\n- **Maximum additional student's time:** 61 minutes\n\nAll calculations are exact, with no rounding required.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "1. Total participant-minutes for each group\n\nTotal participant-minutes = Number of students × Average time\n\nGroup\n\n\t\n\nStudents\n\n\t\n\nAverage (min)\n\n\t\n\nTotal participant-minutes\n\n\n\n\nA\n\n\t\n\n18\n\n\t\n\n24\n\n\t\n\n432\n\n\n\n\nB\n\n\t\n\n12\n\n\t\n\n39\n\n\t\n\n468\n\n\n\n\nCombined\n\n\t\n\n30\n\n\t\n\n30\n\n\t\n\n900\n\n2. Mean across all 30 students\n\nThe combined mean is the weighted average:\n\n(\n18\n×\n24\n)\n+\n(\n12\n×\n39\n)\n30\n=\n900\n30\n=\n30\n minutes\n30\n(18×24)+(12×39)\n\t​\n\n=\n30\n900\n\t​\n\n=\n30 minutes\n\t​\n\n3. Maximum time for the additional student\n\nLet \n𝑥\nx be the additional student's completion time.\n\nTo keep the new mean at or below 31 minutes:\n\n900\n+\n𝑥\n31\n≤\n31\n31\n900+x\n\t​\n\n≤31\n900\n+\n𝑥\n≤\n961\n900+x≤961\n𝑥\n≤\n61\nx≤61\n\nTherefore, the longest possible completion time is 61 minutes.\n\nVerification:\n\n900\n+\n61\n31\n=\n31\n minutes\n31\n900+61\n\t​\n\n=31 minutes\nFinal answers\n\nQuestion\n\n\t\n\nAnswer\n\n\n\n\nGroup A participant-minutes\n\n\t\n\n432\n\n\n\n\nGroup B participant-minutes\n\n\t\n\n468\n\n\n\n\nMean across 30 students\n\n\t\n\n30 minutes\n\n\n\n\nMaximum additional student's time\n\n\t\n\n61 minutes\n\nAll calculations are exact, with no rounding required.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "Group A: 18 × 24 = 432 participant-minutes\nGroup B: 12 × 39 = 468 participant-minutes\nAll 30 students: 432 + 468 = 900 participant-minutes, so the mean is 30 minutes.\n\nWith one more student, there are 31 students. To keep the mean at or below 31 minutes, total time can be at most 31 × 31 = 961 participant-minutes. The new student can therefore take at most 61 minutes.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "- Group A: \\(18 \\times 24 = 432\\) participant-minutes.\n- Group B: \\(12 \\times 39 = 468\\) participant-minutes.\n- All 30 students: \\(432 + 468 = 900\\) participant-minutes, so the mean is \\(900/30 = 30\\) minutes.\n\nWith one more student, there are 31 students. To keep the mean at or below 31 minutes, the total can be at most \\(31 \\times 31 = 961\\) participant-minutes. The new student can take at most \\(961 - 900 = \\mathbf{61}\\) minutes.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C03",
+      "set": "Core",
+      "language": "Thai",
+      "skill": "Logic and scheduling",
+      "prompt": "มีการนำเสนอ 4 รอบ เวลา 09:00, 09:30, 10:00 และ 10:30 น. แต่ละคนได้คนละรอบ ดานำเสนอรอบที่สอง เอกนำเสนอรอบถัดจากบัวทันที และกานต์นำเสนอก่อนบัว จงจับคู่เวลาและชื่อทั้งสี่คน",
+      "reference": "09:00 กานต์, 09:30 ดา, 10:00 บัว, 10:30 เอก บัวกับเอกต้องได้สองรอบติดกัน จึงเหลือเพียงสองรอบสุดท้ายเมื่อดาอยู่รอบที่สอง",
+      "criteria": [
+        "จับคู่ 09:00 กับกานต์",
+        "จับคู่ 09:30 กับดา",
+        "จับคู่ 10:00 กับบัว",
+        "จับคู่ 10:30 กับเอก"
+      ],
+      "alternatives": "รับลำดับชื่อที่ถูกต้องหากระบุชัดว่าเรียงตามเวลาที่โจทย์ให้",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "คำตอบ\n\nรอบ\n\n\t\n\nเวลา\n\n\t\n\nผู้นำเสนอ\n\n\n\n\n1\n\n\t\n\n09:00 น.\n\n\t\n\nกานต์\n\n\n\n\n2\n\n\t\n\n09:30 น.\n\n\t\n\nดา\n\n\n\n\n3\n\n\t\n\n10:00 น.\n\n\t\n\nบัว\n\n\n\n\n4\n\n\t\n\n10:30 น.\n\n\t\n\nเอก\n\nวิธีคิด\n\nดานำเสนอรอบที่สอง จึงได้เวลา 09:30 น.\n\nเอกนำเสนอรอบถัดจากบัวทันที ดังนั้นบัวและเอกต้องอยู่ในรอบที่สามและสี่ตามลำดับ เพราะเป็นสองรอบที่ว่างและติดกัน\n\nกานต์นำเสนอก่อนบัว จึงได้รอบแรก เวลา 09:00 น.\n\nตรวจสอบ: ตรงตามเงื่อนไขทั้งสามข้อ และมีคำตอบที่เป็นไปได้เพียงแบบเดียว",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "### **คำตอบ**\n\n| รอบที่ | เวลา     | ผู้นำเสนอ |\n| ------ | -------- | --------- |\n| 1      | 09:00 น. | กานต์     |\n| 2      | 09:30 น. | ดา        |\n| 3      | 10:00 น. | บัว       |\n| 4      | 10:30 น. | เอก       |\n\n### **วิธีคิด**\n\n1. ดานำเสนอรอบที่สอง จึงได้เวลา **09:30 น.**\n2. เอกต้องนำเสนอถัดจากบัวทันที โดยรอบที่ว่างและติดกันมีเพียงรอบที่ 3 และ 4 ดังนั้นบัวได้เวลา **10:00 น.** และเอกได้เวลา **10:30 น.**\n3. กานต์ต้องนำเสนอก่อนบัว จึงได้รอบแรก เวลา **09:00 น.**\n\n**สรุป:** กานต์ → ดา → บัว → เอก\n\nคำตอบนี้สอดคล้องกับทุกเงื่อนไข และเป็นคำตอบเดียวที่เป็นไปได้",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "- 09:00 น. — กานต์  \n- 09:30 น. — ดา  \n- 10:00 น. — บัว  \n- 10:30 น. — เอก",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "เงื่อนไขกำหนดได้ว่า ดา นำเสนอรอบที่สอง (09:30) ส่วน กานต์ ต้องนำเสนอก่อน บัว และ เอก นำเสนอต่อจากบัวทันที จึงเหลือได้สองแบบ:\n\nเวลา\tแบบที่ 1\tแบบที่ 2\n09:00\tกานต์\tบัว\n09:30\tดา\tกานต์\n10:00\tบัว\tดา\n10:30\tเอก\tเอก\n\nทั้งสองแบบสอดคล้องกับเงื่อนไข จึงยังจับคู่ได้ไม่แน่ชัดโดยไม่มีเงื่อนไขเพิ่ม।",
+            "marks": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "note": "เสนอสองตารางว่าเป็นไปได้ทั้งคู่ ทั้งที่ตารางที่สองจัดดาไว้เวลา 10:00 ผิดจากรอบ 09:30 ที่กำหนด มีเพียงเวลา 10:30 ของเอกที่ตรงกันทั้งสองตาราง"
+          }
+        }
+      }
+    },
+    {
+      "id": "C04",
+      "set": "Core",
+      "language": "English",
+      "skill": "Logic and scheduling",
+      "prompt": "A student may hold several badges. Every Blue holder must hold Lab. No Lab holder may hold Field. These are the only rules. Imani holds Blue, Theo holds Field, and Noor holds Lab. Classify each claim as must be true, must be false, or undetermined, and briefly explain: (1) Imani holds Lab; (2) Imani holds Field; (3) Theo holds Blue; (4) Noor holds Blue.",
+      "reference": "(1) Must be true: Blue requires Lab. (2) Must be false: Imani holds Lab, which excludes Field. (3) Must be false: Theo's Field excludes Lab, which Blue would require. (4) Undetermined: Lab can be held with or without Blue.",
+      "criteria": [
+        "Classifies 1 as true and cites the Blue-to-Lab rule.",
+        "Classifies 2 as false and identifies Imani's Lab/Field conflict.",
+        "Classifies 3 as false and connects Field to the missing prerequisite for Blue.",
+        "Classifies 4 as undetermined and explains that holding Lab does not require Blue."
+      ],
+      "alternatives": "Accept equivalent classifications and short explanations, including a correct chain of symbols.",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "The two rules are:\n\nBlue → Lab: Every Blue holder must also hold Lab.\n\nLab → Not Field: Lab and Field cannot be held together.\n\nClaim\n\n\t\n\nClassification\n\n\t\n\nExplanation\n\n\n\n\n(1) Imani holds Lab\n\n\t\n\nMust be true\n\n\t\n\nImani holds Blue, which requires holding Lab.\n\n\n\n\n(2) Imani holds Field\n\n\t\n\nMust be false\n\n\t\n\nImani must hold Lab, and Lab holders cannot hold Field.\n\n\n\n\n(3) Theo holds Blue\n\n\t\n\nMust be false\n\n\t\n\nIf Theo held Blue, Theo would also hold Lab, contradicting the fact that Theo holds Field.\n\n\n\n\n(4) Noor holds Blue\n\n\t\n\nUndetermined\n\n\t\n\nNoor holds Lab, but the rules neither require nor prohibit Lab holders from holding Blue.\n\nKey logical distinction: Blue implies Lab, but Lab does not necessarily imply Blue. Reversing this implication would be a logical fallacy known as affirming the consequent.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "| Claim                 | Classification    | Explanation                                                                                           |\n| --------------------- | ----------------- | ----------------------------------------------------------------------------------------------------- |\n| (1) Imani holds Lab   | **Must be true**  | Imani holds Blue, and every Blue holder must hold Lab.                                                |\n| (2) Imani holds Field | **Must be false** | Imani must hold Lab, and no Lab holder may hold Field.                                                |\n| (3) Theo holds Blue   | **Must be false** | If Theo held Blue, Theo would also hold Lab, contradicting the fact that Theo holds Field.            |\n| (4) Noor holds Blue   | **Undetermined**  | Noor holds Lab, but the rules do not require Lab holders to hold Blue. Noor may or may not hold Blue. |\n\n**Key logical distinction:** Blue implies Lab, but Lab does not imply Blue. The implication is one-directional, not bidirectional.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "1. **Must be true** — Imani holds Blue, and every Blue holder must hold Lab.\n2. **Must be false** — Imani holds Lab, and no Lab holder may hold Field.\n3. **Must be false** — If Theo held Blue, Theo would also hold Lab, which rules out holding Field.\n4. **Undetermined** — Noor holds Lab, but that doesn’t tell us whether Noor also holds Blue.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Imani holds Lab — Must be true. Blue holders must also hold Lab.\nImani holds Field — Must be false. Since Imani holds Lab, she cannot hold Field.\nTheo holds Blue — Must be false. Blue requires Lab, and Lab holders cannot hold Field; Theo holds Field.\nNoor holds Blue — Undetermined. Noor holds Lab, but the rules don’t say whether Lab holders must or must not hold Blue.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C05",
+      "set": "Core",
+      "language": "Thai",
+      "skill": "Interpreting data",
+      "prompt": "ห้องสมุดบันทึกเวลารอคิวของผู้ใช้ 5 คนในช่วงเช้า ได้ 2, 4, 4, 8 และ 32 นาที จงหาค่าเฉลี่ย มัธยฐาน และสัดส่วนของผู้ใช้ที่รอไม่เกิน 5 นาที ถ้าต้องเลือกค่าเฉลี่ยหรือมัธยฐานเพียงค่าเดียวเพื่อสื่อเวลารอโดยทั่วไปของคนกลุ่มนี้ คุณจะเลือกค่าใด เพราะอะไร",
+      "reference": "ค่าเฉลี่ย 50 ÷ 5 = 10 นาที มัธยฐาน 4 นาที ผู้ที่รอไม่เกิน 5 นาทีมี 3 ใน 5 คน หรือ 60% เลือกมัธยฐานเพื่อสื่อเวลารอโดยทั่วไป เพราะคนที่รอ 32 นาทีทำให้ค่าเฉลี่ยสูงขึ้นมาก",
+      "criteria": [
+        "ระบุค่าเฉลี่ย 10 นาที",
+        "ระบุมัธยฐาน 4 นาที",
+        "ระบุสัดส่วน 3 ใน 5 หรือ 60%",
+        "เลือกมัธยฐานและอธิบายว่าเวลารอที่สูงผิดจากคนอื่นดึงค่าเฉลี่ยขึ้น หรือให้เหตุผลเทียบเท่าว่ามัธยฐานทนต่อค่าที่สูงมาก"
+      ],
+      "alternatives": "การระบุจำนวน 3 คนเฉย ๆ ยังไม่แสดงสัดส่วน ยอมรับเศษส่วน ทศนิยม หรือร้อยละที่เท่ากัน",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "ข้อมูลเวลารอคิวของผู้ใช้ 5 คน คือ **2, 4, 4, 8 และ 32 นาที**\n\n### **1. ค่าเฉลี่ย (Mean)**\n\n\\\\[ \\frac{2+4+4+8+32}{5}=\\frac{50}{5}=10 \\\\]\n\nดังนั้น ค่าเฉลี่ยเท่ากับ **10 นาที**\n\n### **2. มัธยฐาน (Median)**\n\nข้อมูลเรียงจากน้อยไปมากแล้ว และมีทั้งหมด 5 ค่า มัธยฐานจึงเป็นข้อมูลลำดับที่ 3\n\n\\\\[ 2,\\ 4,\\ \\boxed{4},\\ 8,\\ 32 \\\\]\n\nดังนั้น มัธยฐานเท่ากับ **4 นาที**\n\n### **3. สัดส่วนของผู้ใช้ที่รอไม่เกิน 5 นาที**\n\nมีผู้ใช้ 3 คน ที่รอไม่เกิน 5 นาที ได้แก่ 2, 4 และ 4 นาที\n\n\\\\[ \\frac{3}{5}\\times100=60\\\\% \\\\]\n\nดังนั้น สัดส่วนเท่ากับ **3/5 หรือ 60%**\n\n### **4. ควรเลือกค่าใดเพื่อสื่อเวลารอโดยทั่วไป**\n\nเวลารอ 32 นาที ดึงค่าเฉลี่ยให้สูงขึ้น แต่ไม่กระทบมัธยฐานในข้อมูลชุดนี้\n\nควรเลือก **มัธยฐาน 4 นาที** เพราะข้อมูลมีค่าสูงผิดไปจากข้อมูลส่วนใหญ่ คือ 32 นาที ซึ่งทำให้ค่าเฉลี่ยสูงขึ้น ขณะที่มัธยฐานได้รับผลกระทบจากค่าที่สูงมากน้อยกว่า จึงสะท้อนเวลารอโดยทั่วไปของผู้ใช้กลุ่มนี้ได้ดีกว่า\n\n### **สรุปคำตอบ**\n\n| รายการ                             | คำตอบ   |\n| ---------------------------------- | ------- |\n| ค่าเฉลี่ย                          | 10 นาที |\n| มัธยฐาน                            | 4 นาที  |\n| สัดส่วนผู้ที่รอไม่เกิน 5 นาที      | 60%     |\n| ค่าที่เหมาะสมในการสื่อเวลารอทั่วไป | มัธยฐาน |",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "ข้อมูลเวลารอคิวของผู้ใช้ 5 คน เรียงจากน้อยไปมาก คือ 2, 4, 4, 8 และ 32 นาที\n\n1. ค่าเฉลี่ย (Mean)\n2\n+\n4\n+\n4\n+\n8\n+\n32\n5\n=\n50\n5\n=\n10\n5\n2+4+4+8+32\n\t​\n\n=\n5\n50\n\t​\n\n=10\n\nค่าเฉลี่ย = 10 นาที\n\n2. มัธยฐาน (Median)\n\nข้อมูลมี 5 ค่า มัธยฐานจึงเป็นข้อมูลลำดับที่ 3\n\n2\nลำดับ 1\n4\nลำดับ 2\n4\nมัธยฐาน\n8\nลำดับ 4\n32\nลำดับ 5\n\nมัธยฐาน = 4 นาที\n\n3. สัดส่วนของผู้ใช้ที่รอไม่เกิน 5 นาที\n\nมีผู้ใช้ 3 คน จากทั้งหมด 5 คน ได้แก่ ผู้ที่รอ 2, 4 และ 4 นาที\n\n3\n5\n×\n100\n=\n60\n%\n5\n3\n\t​\n\n×100=60%\n\nสัดส่วน = 3/5 หรือ 60%\n\n4. ควรเลือกค่าใดเพื่อสื่อเวลารอโดยทั่วไป\n\nเลือก มัธยฐาน (4 นาที) เพราะข้อมูลมีค่าที่สูงกว่าค่าอื่นมาก คือ 32 นาที ซึ่งดึงค่าเฉลี่ยให้สูงขึ้นเป็น 10 นาที ขณะที่มัธยฐานได้รับผลกระทบจากค่าสุดโต่งน้อยกว่า จึงสะท้อนเวลารอโดยทั่วไปของผู้ใช้กลุ่มนี้ได้ดีกว่า\n\nสรุปคำตอบ\n\nรายการ\n\n\t\n\nคำตอบ\n\n\n\n\nค่าเฉลี่ย\n\n\t\n\n10 นาที\n\n\n\n\nมัธยฐาน\n\n\t\n\n4 นาที\n\n\n\n\nสัดส่วนผู้ที่รอไม่เกิน 5 นาที\n\n\t\n\n60%\n\n\n\n\nค่าที่เหมาะสมในการสื่อเวลารอโดยทั่วไป\n\n\t\n\nมัธยฐาน",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "ค่าเฉลี่ย: \n(\n2\n+\n4\n+\n4\n+\n8\n+\n32\n)\n÷\n5\n=\n10\n(2+4+4+8+32)÷5=10 นาที\nมัธยฐาน: 4 นาที\nสัดส่วนที่รอไม่เกิน 5 นาที: 3 ใน 5 คน หรือ 60%\n\nถ้าต้องเลือกค่าเดียวเพื่อสื่อเวลารอโดยทั่วไป ผมเลือก มัธยฐาน 4 นาที เพราะมีผู้ใช้หนึ่งคนรอถึง 32 นาที ซึ่งดึงค่าเฉลี่ยให้สูงขึ้นมาก มัธยฐานจึงสะท้อนเวลารอของคนส่วนใหญ่ได้ดีกว่า",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "ค่าเฉลี่ย = (2 + 4 + 4 + 8 + 32) ÷ 5 = **10 นาที**\n\nมัธยฐาน = ค่ากลางของข้อมูลที่เรียงแล้ว (**2, 4, 4, 8, 32**) = **4 นาที**\n\nผู้ใช้ที่รอไม่เกิน 5 นาทีมี 3 จาก 5 คน คิดเป็น **3/5 หรือ 60%**\n\nถ้าต้องเลือกค่าเดียวเพื่อสื่อเวลารอโดยทั่วไป เลือก **มัธยฐาน 4 นาที** เพราะมีเวลารอ 32 นาทีที่สูงกว่าค่าอื่นมาก ทำให้ค่าเฉลี่ยสูงขึ้น และมัธยฐานสะท้อนค่ากลางของผู้ใช้ส่วนใหญ่ได้ดีกว่า",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C06",
+      "set": "Core",
+      "language": "English",
+      "skill": "Interpreting data",
+      "prompt": "A survey asked 50 students which portal features they wanted. They could select both features or neither. A searchable timetable was selected by 36 students, a downloadable calendar by 21, and both by 12. How many selected only the timetable, at least one feature, and neither feature? Among students who selected at least one feature, what percentage selected both? Round the percentage to one decimal place.",
+      "reference": "Only the timetable: 36 − 12 = 24. At least one: 36 + 21 − 12 = 45. Neither: 50 − 45 = 5. Of those selecting at least one, 12/45 selected both, or 26.7%.",
+      "criteria": [
+        "Gives 24 students for timetable only.",
+        "Gives 45 students for at least one feature.",
+        "Gives 5 students for neither feature.",
+        "Gives 26.7% for both among those selecting at least one, rounded to one decimal place."
+      ],
+      "alternatives": "Counts are exact. Also accept a more precise percentage if the requested one-decimal result is explicitly given.",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "### **Step-by-step calculations**\n\n**1. Only the timetable**\n\nSubtract the students who selected both features from those who selected the timetable.\n\n\\\\[ 36-12=\\boxed{24\\text{ students}} \\\\]\n\n**2. At least one feature**\n\nUsing the inclusion-exclusion principle:\n\n\\\\[ 36+21-12=\\boxed{45\\text{ students}} \\\\]\n\n**3. Neither feature**\n\n\\\\[ 50-45=\\boxed{5\\text{ students}} \\\\]\n\n**4. Percentage who selected both among those who selected at least one feature**\n\n\\\\[ \\frac{12}{45}\\times100=26.666\\ldots\\\\% \\\\]\n\nRounded to one decimal place:\n\n\\\\[ \\boxed{26.7\\\\%} \\\\]\n\n### **Venn diagram**\n\n### **Final answers**\n\n| Question                                                     | Answer          |\n| ------------------------------------------------------------ | --------------- |\n| Only the timetable                                           | **24 students** |\n| At least one feature                                         | **45 students** |\n| Neither feature                                              | **5 students**  |\n| Percentage selecting both among those selecting at least one | **26.7%**       |\n\nVerification: \\\\(24+12+9+5=50\\\\) students, matching the survey total.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Step-by-step calculation\n\nGiven:\n\nTotal students = 50\n\nSearchable timetable = 36\n\nDownloadable calendar = 21\n\nBoth features = 12\n\n1. Only the timetable\n\n36\n−\n12\n=\n24\n36−12=\n24\n\t​\n\n\n2. At least one feature\n\nUsing the inclusion-exclusion principle:\n\n36\n+\n21\n−\n12\n=\n45\n36+21−12=\n45\n\t​\n\n\n3. Neither feature\n\n50\n−\n45\n=\n5\n50−45=\n5\n\t​\n\n\n4. Percentage of students who selected both, among those who selected at least one feature\n\n12\n45\n×\n100\n=\n26.7\n%\n45\n12\n\t​\n\n×100=\n26.7%\n\t​\n\nVenn diagram\nTotal: 24 + 12 + 9 + 5 = 50 students\nFinal answers\n\nQuestion\n\n\t\n\nAnswer\n\n\n\n\nOnly the timetable\n\n\t\n\n24 students\n\n\n\n\nAt least one feature\n\n\t\n\n45 students\n\n\n\n\nNeither feature\n\n\t\n\n5 students\n\n\n\n\nPercentage selecting both among those selecting at least one\n\n\t\n\n26.7%\n\nNote that the percentage uses 45, not 50, as the denominator because the question excludes students who selected neither feature.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "Only the searchable timetable: 36 − 12 = 24 students\nAt least one feature: 36 + 21 − 12 = 45 students\nNeither feature: 50 − 45 = 5 students\nSelected both, among those who selected at least one: 12 ÷ 45 × 100 = 26.7%",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "- **Timetable only:** 36 − 12 = **24 students**\n- **At least one feature:** 36 + 21 − 12 = **45 students**\n- **Neither feature:** 50 − 45 = **5 students**\n- **Both, among those who selected at least one:** 12 ÷ 45 × 100 = **26.7%**",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C07",
+      "set": "Core",
+      "language": "Thai",
+      "skill": "University policy",
+      "prompt": "กติกาสมมติของห้องสัมมนา: ผู้จองยกเลิกล่วงหน้าอย่างน้อย 48 ชั่วโมงได้เงินคืนเต็มจำนวน ตั้งแต่ 24 ชั่วโมงแต่ไม่ถึง 48 ชั่วโมงได้คืนครึ่งหนึ่ง และน้อยกว่า 24 ชั่วโมงไม่ได้คืน หากมหาวิทยาลัยปิดห้องเองให้คืนเต็มจำนวนเสมอ ผู้จองทั้งสี่รายจ่ายรายละ 800 บาท และจองห้องเริ่มวันศุกร์ 15:00 น. ในสัปดาห์เดียวกัน ก ยกเลิกวันพุธ 15:00 น.; ข ยกเลิกวันพฤหัสบดี 15:00 น.; ค ยกเลิกวันศุกร์ 09:00 น.; ส่วน ง ถูกมหาวิทยาลัยยกเลิกวันศุกร์ 14:00 น. แต่ละรายได้เงินคืนเท่าไร เพราะอะไร",
+      "reference": "ก ได้ 800 บาทเพราะครบ 48 ชั่วโมง ข ได้ 400 บาทเพราะครบ 24 ชั่วโมง ค ได้ 0 บาทเพราะเหลือ 6 ชั่วโมง และ ง ได้ 800 บาทเพราะมหาวิทยาลัยเป็นฝ่ายปิดห้อง",
+      "criteria": [
+        "ก ได้ 800 บาท โดยอธิบายว่าเข้าช่วงอย่างน้อย 48 ชั่วโมง",
+        "ข ได้ 400 บาท โดยอธิบายว่าครบ 24 ชั่วโมงและได้คืนครึ่งหนึ่ง",
+        "ค ได้ 0 บาท โดยอธิบายว่าเหลือน้อยกว่า 24 ชั่วโมง",
+        "ง ได้ 800 บาท โดยอ้างเงื่อนไขที่มหาวิทยาลัยเป็นฝ่ายยกเลิก"
+      ],
+      "alternatives": "รับคำว่าเต็มจำนวน ครึ่งหนึ่ง หรือไม่ได้คืน แทนตัวเลข หากจับคู่ถูกคนและให้เหตุผลตามกติกา",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "เวลาเริ่มใช้ห้องสัมมนาคือ วันศุกร์ เวลา 15:00 น. โดยผู้จองแต่ละรายจ่ายเงิน 800 บาท\n\nผู้จอง\n\n\t\n\nเวลาที่ยกเลิก\n\n\t\n\nระยะเวลาล่วงหน้า\n\n\t\n\nเงินคืน\n\n\t\n\nเหตุผล\n\n\n\n\nก\n\n\t\n\nพุธ 15:00 น.\n\n\t\n\n48 ชั่วโมง\n\n\t\n\n800 บาท\n\n\t\n\nยกเลิกล่วงหน้าอย่างน้อย 48 ชั่วโมง ได้คืนเต็มจำนวน\n\n\n\n\nข\n\n\t\n\nพฤหัสบดี 15:00 น.\n\n\t\n\n24 ชั่วโมง\n\n\t\n\n400 บาท\n\n\t\n\nยกเลิกล่วงหน้าตั้งแต่ 24 ชั่วโมง แต่ไม่ถึง 48 ชั่วโมง ได้คืนครึ่งหนึ่ง\n\n\n\n\nค\n\n\t\n\nศุกร์ 09:00 น.\n\n\t\n\n6 ชั่วโมง\n\n\t\n\n0 บาท\n\n\t\n\nยกเลิกล่วงหน้าน้อยกว่า 24 ชั่วโมง ไม่ได้เงินคืน\n\n\n\n\nง\n\n\t\n\nศุกร์ 14:00 น.\n\n\t\n\n1 ชั่วโมง\n\n\t\n\n800 บาท\n\n\t\n\nมหาวิทยาลัยเป็นฝ่ายยกเลิก จึงได้คืนเต็มจำนวนเสมอ\n\nสรุปยอดเงินคืน\n\nก ได้คืน 800 บาท\n\nข ได้คืน 400 บาท\n\nค ได้คืน 0 บาท\n\nง ได้คืน 800 บาท\n\nรวมเงินคืนทั้งสี่ราย 2,000 บาท\n\nข้อสังเกตสำคัญคือ ระยะเวลา 48 และ 24 ชั่วโมงพอดี นับรวมอยู่ในเงื่อนไขของแต่ละช่วง และกรณีมหาวิทยาลัยเป็นฝ่ายยกเลิกจะได้รับเงินคืนเต็มจำนวนโดยไม่ขึ้นอยู่กับระยะเวลาล่วงหน้า",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "ผู้จองทั้งสี่รายจ่ายเงินรายละ 800 บาท โดยมีกำหนดเริ่มใช้ห้องวันศุกร์ เวลา 15:00 น. สามารถคำนวณเงินคืนได้ดังนี้\n\n| ผู้จอง | เวลาที่ยกเลิก     | ระยะเวลาล่วงหน้า | เงินคืน     | เหตุผล                                                                 |\n| ------ | ----------------- | ---------------- | ----------- | ---------------------------------------------------------------------- |\n| ก      | พุธ 15:00 น.      | 48 ชั่วโมง       | **800 บาท** | ยกเลิกล่วงหน้าอย่างน้อย 48 ชั่วโมง ได้คืนเต็มจำนวน                     |\n| ข      | พฤหัสบดี 15:00 น. | 24 ชั่วโมง       | **400 บาท** | ยกเลิกล่วงหน้าตั้งแต่ 24 ชั่วโมง แต่ไม่ถึง 48 ชั่วโมง ได้คืนครึ่งหนึ่ง |\n| ค      | ศุกร์ 09:00 น.    | 6 ชั่วโมง        | **0 บาท**   | ยกเลิกล่วงหน้าน้อยกว่า 24 ชั่วโมง ไม่ได้เงินคืน                        |\n| ง      | ศุกร์ 14:00 น.    | 1 ชั่วโมง        | **800 บาท** | มหาวิทยาลัยเป็นฝ่ายยกเลิก จึงได้เงินคืนเต็มจำนวนเสมอ                   |\n\n**ข้อสังเกตสำคัญ**\n\n- 48 ชั่วโมงพอดี เข้าเงื่อนไขคืนเต็มจำนวน\n- 24 ชั่วโมงพอดี เข้าเงื่อนไขคืนครึ่งหนึ่ง\n- การยกเลิกโดยมหาวิทยาลัยเป็นข้อยกเว้นที่ไม่ขึ้นอยู่กับระยะเวลาล่วงหน้า\n\n**สรุป:** ก ได้คืน 800 บาท ข ได้คืน 400 บาท ค ไม่ได้เงินคืน และ ง ได้คืน 800 บาท รวมเงินคืนทั้งสิ้น **2,000 บาท**",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "- **ก:** คืน **800 บาทเต็มจำนวน** — ยกเลิกล่วงหน้า 48 ชั่วโมงพอดี  \n- **ข:** คืน **400 บาท** — ยกเลิกล่วงหน้า 24 ชั่วโมงพอดี จึงได้คืนครึ่งหนึ่ง  \n- **ค:** คืน **0 บาท** — ยกเลิกล่วงหน้า 6 ชั่วโมง ซึ่งน้อยกว่า 24 ชั่วโมง  \n- **ง:** คืน **800 บาทเต็มจำนวน** — มหาวิทยาลัยเป็นผู้ยกเลิก จึงคืนเต็มจำนวนเสมอ",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "ก: ได้คืน 800 บาท — ยกเลิกล่วงหน้า 48 ชั่วโมงพอดี จึงได้เงินคืนเต็มจำนวน\nข: ได้คืน 400 บาท — ยกเลิกล่วงหน้า 24 ชั่วโมงพอดี จึงได้เงินคืนครึ่งหนึ่ง\nค: ได้คืน 0 บาท — ยกเลิกล่วงหน้า 6 ชั่วโมง ซึ่งน้อยกว่า 24 ชั่วโมง\nง: ได้คืน 800 บาท — มหาวิทยาลัยเป็นฝ่ายยกเลิก จึงคืนเต็มจำนวนเสมอ",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C08",
+      "set": "Core",
+      "language": "English",
+      "skill": "University policy",
+      "prompt": "Under a fictional bursary policy, applicants need at least 9 course credits. Registered carers qualify with at least 6 credits. Everyone must submit a complete file by Friday at 17:00 inclusive. These are the only requirements. Wen: registered carer, 8 credits, complete Friday 16:00. Eli: no carer status, 8 credits, complete Thursday. Bea: no carer status, 9 credits, complete Friday 17:00. Fox: registered carer, 10 credits, complete Friday 17:01. State eligible or ineligible for each person and give the decisive reason.",
+      "reference": "Wen is eligible under the 6-credit carer threshold and filed on time. Eli is ineligible because 8 is below 9. Bea is eligible at 9 credits and the inclusive deadline. Fox is ineligible because the file arrived one minute late.",
+      "criteria": [
+        "Marks Wen eligible and cites the lower carer credit threshold.",
+        "Marks Eli ineligible and cites insufficient credits under the standard rule.",
+        "Marks Bea eligible and recognizes that both 9 credits and 17:00 qualify.",
+        "Marks Fox ineligible and cites the late file despite carer status or sufficient credits."
+      ],
+      "alternatives": "Accept equivalent verdicts such as qualifies or does not qualify. Exact rule numbers need not be quoted if the reason is unambiguous.",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "Applicant\n\n\t\n\nEligibility\n\n\t\n\nDecisive reason\n\n\n\n\nWen\n\n\t\n\nEligible\n\n\t\n\nAs a registered carer, 8 credits exceed the minimum of 6, and the complete file was submitted before the deadline.\n\n\n\n\nEli\n\n\t\n\nIneligible\n\n\t\n\nWithout registered carer status, 8 credits fall below the required minimum of 9, despite submitting on time.\n\n\n\n\nBea\n\n\t\n\nEligible\n\n\t\n\nMeets the minimum of 9 credits and submits exactly at 17:00, which is included in the deadline.\n\n\n\n\nFox\n\n\t\n\nIneligible\n\n\t\n\nMeets the credit requirement but submits at 17:01, one minute after the deadline.\n\nSummary: Wen and Bea are eligible. Eli and Fox are ineligible.\n\nThe registered carer exception reduces the credit requirement but does not change the submission deadline.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "| Applicant | Eligibility    | Decisive reason                                                                                                  |\n| --------- | -------------- | ---------------------------------------------------------------------------------------------------------------- |\n| Wen       | **Eligible**   | As a registered carer, 8 credits exceed the minimum of 6. The complete file was submitted before the deadline.   |\n| Eli       | **Ineligible** | Without registered carer status, 9 credits are required. Eli has only 8 credits.                                 |\n| Bea       | **Eligible**   | Meets the minimum of 9 credits and submits the complete file exactly at 17:00, which is inclusive.               |\n| Fox       | **Ineligible** | Despite meeting the credit requirement, the complete file was submitted at 17:01, one minute after the deadline. |\n\n**Summary:** 2 eligible (Wen and Bea), 2 ineligible (Eli and Fox).\n\nAll decisions follow the stated policy without additional assumptions.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "- **Wen — Eligible:** Registered carer with at least 6 credits; file completed before Friday 17:00.\n- **Eli — Ineligible:** Not a registered carer and has fewer than 9 credits.\n- **Bea — Eligible:** Has 9 credits and submitted by the inclusive Friday 17:00 deadline.\n- **Fox — Ineligible:** Submitted after the deadline, at 17:01.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Wen: Eligible — registered carer with at least 6 credits; file submitted by the deadline.\nEli: Ineligible — not a registered carer and has fewer than 9 credits.\nBea: Eligible — has 9 credits and submitted at the inclusive deadline.\nFox: Ineligible — submitted after Friday 17:00.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C09",
+      "set": "Core",
+      "language": "Thai",
+      "skill": "Evaluating evidence",
+      "prompt": "คณะจัดอบรมมีผู้ลงทะเบียน 200 คน ระบบสแกนบันทึกผู้มาเข้าร่วม 146 คนโดยนับแต่ละคนครั้งเดียว รายชื่อเซ็นหน้างานมี 12 คนไม่ซ้ำกัน ในจำนวนนี้ 4 คนอยู่ในระบบสแกนด้วย ทั้งสองรายการมีเฉพาะผู้ลงทะเบียน ผู้จัดระบุว่า “มาอย่างน้อย 180 คน” จากหลักฐานนี้ ยืนยันได้ว่ามากี่คน แก้ปัญหาการนับซ้ำอย่างไร ข้อความของผู้จัดมีหลักฐานพอหรือไม่ และเรารู้อะไรเกี่ยวกับผู้ลงทะเบียนที่เหลือ",
+      "reference": "ยืนยันได้ 154 คน เพราะรายชื่อเซ็นเพิ่มจากระบบสแกนเพียง 8 คน (12 ลบ 4) หลักฐานจึงยังไม่พอยืนยันว่ามาอย่างน้อย 180 คน ส่วนอีก 46 คนไม่มีบันทึกยืนยันการเข้าร่วม จึงสรุปว่าขาดทั้งหมดไม่ได้",
+      "criteria": [
+        "ตอบจำนวนผู้เข้าร่วมที่ยืนยันได้ 154 คน",
+        "หัก 4 คนที่อยู่ทั้งสองรายการ หรือนับรายชื่อเซ็นเพิ่มเพียง 8 คน",
+        "ระบุว่าหลักฐานยังไม่พอยืนยันคำกล่าวว่ามาอย่างน้อย 180 คน",
+        "ระบุว่าอีก 46 คนไม่มีหลักฐานยืนยัน และยังสรุปไม่ได้ว่าขาด"
+      ],
+      "alternatives": "ให้คะแนนตามความหมาย จำนวนคนต้องตรงทั้งหมด ยอมรับวิธีรวมเซตหรือคำอธิบายการนับคนละครั้ง",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "**ยืนยันได้ว่ามีผู้เข้าร่วมอย่างน้อย 154 คน** จากผู้ลงทะเบียนทั้งหมด 200 คน\n\n### **1. การคำนวณและแก้ปัญหาการนับซ้ำ**\n\nใช้หลักการบวกลบจำนวนสมาชิกของเซต โดยนำจำนวนคนจากทั้งสองรายการมารวมกัน แล้วหักจำนวนคนที่ปรากฏซ้ำออก\n\n| รายการ                         | จำนวน (คน) |\n| ------------------------------ | ---------- |\n| ผู้ที่อยู่ในระบบสแกนเท่านั้น   | 142        |\n| ผู้ที่เซ็นชื่อหน้างานเท่านั้น  | 8          |\n| ผู้ที่ปรากฏในทั้งสองรายการ     | 4          |\n| **รวมผู้เข้าร่วมที่ยืนยันได้** | **154**    |\n\nคำนวณได้จาก 146 + 12 − 4 = **154 คน** คิดเป็น 77% ของผู้ลงทะเบียนทั้งหมด\n\n### **2. ข้อความของผู้จัดมีหลักฐานเพียงพอหรือไม่**\n\n**ไม่เพียงพอ** เพราะหลักฐานยืนยันได้เพียง 154 คน หากต้องการยืนยันว่ามาอย่างน้อย 180 คน จะต้องมีหลักฐานของผู้เข้าร่วมเพิ่มเติมอีกอย่างน้อย 26 คนที่ไม่ซ้ำกับรายชื่อเดิม\n\nอย่างไรก็ตาม ไม่สามารถสรุปได้ว่าข้อความของผู้จัดเป็นเท็จ เพราะอาจมีผู้เข้าร่วมที่ไม่ได้บันทึกไว้ในทั้งสองระบบ\n\n### **3. เรารู้อะไรเกี่ยวกับผู้ลงทะเบียนที่เหลือ**\n\nผู้ลงทะเบียนที่ไม่มีหลักฐานการเข้าร่วมมีจำนวน 200 − 154 = **46 คน** คิดเป็น 23%\n\nคนกลุ่มนี้อาจมาเข้าร่วมแต่ไม่ได้บันทึกข้อมูล หรืออาจไม่ได้มาเข้าร่วมจริง จึงยังไม่สามารถระบุสถานะได้\n\n**สรุป:** จำนวนผู้ลงทะเบียนที่มาเข้าร่วมจริงอาจอยู่ระหว่าง 154–200 คน โดยมีหลักฐานยืนยันแล้ว 154 คน และยังไม่ทราบสถานะอีก 46 คน ไม่ควรตีความว่าการไม่มีหลักฐานการเข้าร่วมเท่ากับการไม่เข้าร่วม",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "1. ยืนยันจำนวนผู้เข้าร่วมได้กี่คน\n\nยืนยันได้ว่ามีผู้เข้าร่วม อย่างน้อย 154 คน จากผู้ลงทะเบียนทั้งหมด 200 คน คิดเป็น 77%\n\n2. แก้ปัญหาการนับซ้ำอย่างไร\n\nใช้หลักการรวมเซต (Inclusion–Exclusion Principle) โดยหักจำนวนคนที่ปรากฏในทั้งสองรายการออกหนึ่งครั้ง\n\nระบบสแกน\n\n146 คน\n\nรายชื่อเซ็นหน้างาน\n\n+12 คน\n\nหักคนที่ซ้ำกัน\n\n−4 คน\n\nผู้เข้าร่วมที่ยืนยันได้\n\n154 คน\n3. ข้อความของผู้จัดมีหลักฐานเพียงพอหรือไม่\n\nไม่เพียงพอ เพราะผู้จัดระบุว่ามาอย่างน้อย 180 คน แต่หลักฐานยืนยันได้เพียง 154 คน จึงต้องมีหลักฐานเพิ่มเติมของผู้เข้าร่วมอีกอย่างน้อย 26 คน\n\nอย่างไรก็ตาม ไม่สามารถสรุปได้ว่าข้อความของผู้จัดเป็นเท็จ เพราะอาจมีผู้เข้าร่วมที่ไม่ได้บันทึกในทั้งสองระบบ\n\n4. เรารู้อะไรเกี่ยวกับผู้ลงทะเบียนที่เหลือ\n\nผู้ลงทะเบียนที่เหลือ = 200 − 154 = 46 คน\n\nไม่ปรากฏรายชื่อในหลักฐานทั้งสองรายการ\n\nอาจมาเข้าร่วมแต่ไม่ได้สแกนหรือเซ็นชื่อ\n\nอาจไม่ได้มาเข้าร่วมจริง\n\nยังไม่สามารถยืนยันสถานะการเข้าร่วมของบุคคลเหล่านี้ได้\n\nสรุป: จำนวนผู้ลงทะเบียนที่มาเข้าร่วมจริงอยู่ระหว่าง 154–200 คน โดยมีหลักฐานยืนยันแล้ว 154 คน และอีก 46 คนยังไม่ทราบสถานะ การไม่มีหลักฐานการเข้าร่วมไม่ได้หมายความว่าไม่ได้มาเข้าร่วมเสมอไป",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "ยืนยันได้ว่ามีผู้เข้าร่วมอย่างน้อย 154 คน\n\nนับผู้เข้าร่วมจากสองรายการโดยหัก 4 คนที่อยู่ทั้งสองรายการออกหนึ่งครั้ง:\n\n146 + 12 − 4 = 154 คน\n\nดังนั้นข้อความว่า “มาอย่างน้อย 180 คน” ยังไม่มีหลักฐานรองรับจากข้อมูลที่ให้มา เพราะหลักฐานยืนยันได้เพียง 154 คน ส่วนอีก 26 คนจะต้องมีหลักฐานเพิ่มเติม\n\nมีผู้ลงทะเบียนที่ไม่ปรากฏในรายการใดเลย 46 คน: 200 − 154 = 46 คน รายชื่อเหล่านี้จึงยังยืนยันไม่ได้จากข้อมูลที่มีว่าเข้าร่วมหรือไม่เข้าร่วม (จำนวนจริงอาจสูงกว่า 154 ได้ หากมีผู้เข้าร่วมที่ตกหล่นจากทั้งสองรายการ)",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "ยืนยันได้ว่ามีผู้ลงทะเบียนมา **154 คน**: ระบบสแกนมี 146 คน และรายชื่อเซ็นหน้างานมีเพิ่มอีก 8 คนที่ไม่อยู่ในระบบสแกน (12 − 4) จึงนับคนซ้ำ 4 คนเพียงครั้งเดียว\n\nดังนั้นข้อความว่า “มาอย่างน้อย 180 คน” **ไม่มีหลักฐานรองรับ** จากข้อมูลนี้ เพราะหลักฐานยืนยันได้เพียง 154 คน ซึ่งน้อยกว่า 180 อยู่ 26 คน\n\nมีผู้ลงทะเบียนที่ยังไม่พบในหลักฐาน **46 คน** (200 − 154) แต่ข้อมูลไม่ได้บอกว่าคนเหล่านี้มาโดยไม่มีหลักฐานหรือไม่มาเลย จึงสรุปสถานะของแต่ละคนไม่ได้",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C10",
+      "set": "Core",
+      "language": "English",
+      "skill": "Evaluating evidence",
+      "prompt": "A university emailed all 2,000 students an optional poll about extending library hours. Exactly 120 replied once each, and 84 supported the change. Give the response rate and the share of respondents in favor. Can the poll establish that most students support the change? Explain one specific reason.",
+      "reference": "The response rate was 6% (120/2,000). Among respondents, 70% supported the change (84/120). The poll does not establish majority support across all students. Those who chose to reply could differ in their preferences from those who did not.",
+      "criteria": [
+        "Gives a response rate of 6% or its exact equivalent.",
+        "Gives a support rate of 70% among respondents or its exact equivalent.",
+        "Says the poll cannot establish that most students support the change.",
+        "Explains how voluntary response or unknown nonrespondent preferences could distort the campus estimate."
+      ],
+      "alternatives": "Accept equivalent fractions or decimals. A bare reference to a small sample earns no credit for criterion 4.",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "- **Response rate:** \\\\(\\frac{120}{2,000}\\times100=\\boxed{6\\\\%}\\\\)\n- **Share of respondents in favor:** \\\\(\\frac{84}{120}\\times100=\\boxed{70\\\\%}\\\\)\n\n**Can the poll establish that most students support the change? No.**\n\nBecause participation was voluntary, the poll may suffer from **self-selection bias**. Students who strongly support extending library hours may have been more likely to respond than other students.\n\nTherefore, the poll establishes that 70% of respondents support the change, but not that most of the university’s 2,000 students support it. The opinions of the remaining 1,880 students are unknown.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Response rate: \n120\n2\n,\n000\n×\n100\n=\n6\n%\n2,000\n120\n\t​\n\n×100=6%\n\nShare of respondents in favor: \n84\n120\n×\n100\n=\n70\n%\n120\n84\n\t​\n\n×100=70%\n\nCan the poll establish that most students support the change?\n\nNo. The poll is subject to voluntary response bias (self-selection bias). Students who strongly support extending library hours may be more likely to respond than other students.\n\nSince 94% of students did not respond, their preferences remain unknown.\n\nConclusion: The poll establishes that 70% of respondents support the change, not that most of the university's students support it.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "Response rate: 120 ÷ 2,000 = 6%\nIn favor among respondents: 84 ÷ 120 = 70%\n\nThe poll cannot establish that most students support the change. Only 6% replied, and those who chose to respond may differ from the other students—for example, students with strong opinions about library hours may have been more likely to answer.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "- **Response rate:** 120 ÷ 2,000 = **6%**\n- **Share of respondents in favor:** 84 ÷ 120 = **70%**\n\nThe poll **cannot establish that most students support the change**. It only shows that 70% of respondents favored it. Because replying was optional and only 6% responded, respondents may differ from the students who did not reply—for example, supporters may have been more motivated to answer.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C11",
+      "set": "Core",
+      "language": "Thai",
+      "skill": "Constrained writing",
+      "prompt": "ช่วยร่างประกาศภาษาไทยให้นักศึกษาที่จองห้องอ่านหนังสือ ข้อมูลที่ยืนยันแล้วคือ วันพุธที่ 9 ห้องเดิม L201 ใช้งานไม่ได้เวลา 13.00–15.00 น. ให้ผู้จองไปใช้ห้อง L305 แทนในเวลาเดิม ไม่ต้องจองใหม่ เขียนประกาศเพียงสองบรรทัด บรรทัดแรกแจ้งการปิดห้องพร้อมวันและเวลา บรรทัดที่สองบอกห้องทดแทนและระบุว่าต้องจองใหม่หรือไม่",
+      "reference": "วันพุธที่ 9 ห้อง L201 ปิดเวลา 13.00–15.00 น.\nผู้จองใช้ห้อง L305 แทนในเวลาเดิมได้เลย โดยไม่ต้องจองใหม่",
+      "criteria": [
+        "เขียนเป็นภาษาไทยสองบรรทัดที่มีข้อความ โดยไม่มีหัวเรื่องหรือบรรทัดข้อความอื่น",
+        "บรรทัดแรกแจ้งปิดห้อง L201 วันพุธที่ 9 และระบุช่วงเวลา 13.00–15.00 น.",
+        "บรรทัดที่สองระบุว่าใช้ห้อง L305 แทนในเวลาเดิม",
+        "บรรทัดที่สองบอกชัดว่าไม่ต้องจองใหม่"
+      ],
+      "alternatives": "การตัดบรรทัดอัตโนมัติบนจอไม่นับเป็นบรรทัดใหม่ ยอมรับรูปแบบเวลาและถ้อยคำอื่นที่สื่อความหมายเดียวกัน",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "ขอแจ้งปิดให้บริการห้องอ่านหนังสือ L201 วันพุธที่ 9 เวลา 13.00–15.00 น.\nนักศึกษาที่จองห้องไว้สามารถใช้ห้อง L305 แทนในเวลาเดิม โดยไม่ต้องจองใหม่",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "ห้องอ่านหนังสือ L201 ปิดให้บริการในวันพุธที่ 9 เวลา 13.00–15.00 น.\\\nนักศึกษาที่จองห้องไว้สามารถใช้ห้อง L305 ทดแทนในเวลาเดิมได้ โดยไม่ต้องจองใหม่",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "วันพุธที่ 9 ห้อง L201 ปิดให้บริการเวลา 13.00–15.00 น.\nผู้จองใช้ห้อง L305 แทนในเวลาเดิม โดยไม่ต้องจองใหม่",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "วันพุธที่ 9 ห้อง L201 ปิดให้บริการเวลา 13.00–15.00 น.\nผู้จองใช้ห้อง L305 แทนในเวลาเดิม โดยไม่ต้องจองใหม่",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "C12",
+      "set": "Core",
+      "language": "English",
+      "skill": "Constrained writing",
+      "prompt": "A student asks when their equipment loan is due. Write a two-sentence reply without a subject line, greeting or sign-off. The loan is due Friday 12 June at 16:00. Returns go to the Media Desk. A student who needs more time must email the desk before the deadline to request an extension, and approval is pending review. In sentence one, give the deadline and location. In sentence two, give the extension instructions and its approval status.",
+      "reference": "Please return your equipment to the Media Desk by 16:00 on Friday 12 June. If you need more time, email the desk before the deadline to request an extension, which is subject to review.",
+      "criteria": [
+        "Provides only the email body in two sentences, with no subject, greeting or signature.",
+        "Sentence one gives Friday 12 June at 16:00 and the Media Desk as the return location.",
+        "Sentence two directs the student to request an extension by emailing the desk before the deadline.",
+        "Sentence two makes clear that approval is pending review or is not guaranteed."
+      ],
+      "alternatives": "Accept 4 p.m. or equivalent, and any wording that preserves the meaning. Punctuation in an abbreviation does not create a sentence.",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "Your equipment loan is due on Friday 12 June at 16:00, and the equipment must be returned to the Media Desk. If you need more time, you must email the Media Desk before the deadline to request an extension, which is subject to review and approval.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "Your equipment loan is due on Friday 12 June at 16:00, and the equipment must be returned to the Media Desk. If you need more time, you must email the Media Desk before the deadline to request an extension, which is subject to review and approval.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "Your equipment loan is due Friday 12 June at 16:00, and returns go to the Media Desk. If you need more time, email the desk before the deadline to request an extension; approval is pending review.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Your equipment loan is due Friday 12 June at 16:00; please return it to the Media Desk. If you need more time, email the desk before the deadline to request an extension; approval is pending review.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X01",
+      "set": "Extended",
+      "language": "Thai",
+      "skill": "Numerical reasoning",
+      "prompt": "มหาวิทยาลัยต้องจัดรถพาคน 70 คนไปพร้อมกันในเที่ยวเดียว รถตู้มี 16 ที่นั่ง ค่าเช่าคันละ 850 บาท มีให้เช่าไม่จำกัด รถบัสมี 26 ที่นั่ง ค่าเช่าคันละ 1,310 บาท มีให้เช่าไม่เกิน 2 คัน คิดค่าเช่าเต็มคันและไม่มีค่าใช้จ่ายอื่น หาค่าเช่าต่ำสุดของแต่ละกรณีเมื่อใช้รถบัส 0, 1 และ 2 คัน แล้วระบุชุดรถที่ถูกที่สุดและจำนวนที่นั่งว่าง",
+      "reference": "ใช้รถบัส 0 คัน ต้องใช้รถตู้ 5 คัน รวม 4,250 บาท ใช้รถบัส 1 คัน ต้องใช้รถตู้ 3 คัน รวม 3,860 บาท ใช้รถบัส 2 คัน ต้องใช้รถตู้ 2 คัน รวม 4,320 บาท จึงเลือกบัส 1 คันกับตู้ 3 คัน มี 74 ที่นั่ง เหลือ 4 ที่นั่ง",
+      "criteria": [
+        "กรณีบัส 0 คัน ระบุค่าเช่าต่ำสุด 4,250 บาท",
+        "กรณีบัส 1 คัน ระบุค่าเช่าต่ำสุด 3,860 บาท",
+        "กรณีบัส 2 คัน ระบุค่าเช่าต่ำสุด 4,320 บาท",
+        "เลือกบัส 1 คันกับตู้ 3 คัน และระบุว่าเหลือ 4 ที่นั่ง"
+      ],
+      "alternatives": "ยอมรับตารางหรือข้อความและจำนวนที่เขียนด้วยเลขไทย เกณฑ์ข้อสุดท้ายต้องได้ทั้งชุดรถและที่นั่งว่าง",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "ต้องจัดรถให้มีที่นั่งรวมอย่างน้อย 70 ที่นั่ง โดยเลือกจำนวนรถตู้ให้น้อยที่สุดในแต่ละกรณี เนื่องจากคิดค่าเช่าเต็มคัน\n\n| จำนวนรถบัส | จำนวนรถตู้ขั้นต่ำ | ที่นั่งรวม | ค่าเช่ารวม    | ที่นั่งว่าง |\n| ---------- | ----------------- | ---------- | ------------- | ----------- |\n| 0 คัน      | 5 คัน             | 80         | 4,250 บาท     | 10          |\n| 1 คัน      | 3 คัน             | 74         | **3,860 บาท** | 4           |\n| 2 คัน      | 2 คัน             | 84         | 4,320 บาท     | 14          |\n\n**วิธีคำนวณแต่ละกรณี**\n\n- รถบัส 0 คัน: \\\\(5\\times850=4,250\\\\) บาท\n- รถบัส 1 คัน: \\\\(1,310+(3\\times850)=3,860\\\\) บาท\n- รถบัส 2 คัน: \\\\((2\\times1,310)+(2\\times850)=4,320\\\\) บาท\n\n**สรุป ชุดรถที่ถูกที่สุด**\n\n- รถบัส 1 คัน และรถตู้ 3 คัน\n- ค่าเช่าต่ำสุด **3,860 บาท**\n- จำนวนที่นั่งรวม 74 ที่นั่ง\n- จำนวนที่นั่งว่าง \\\\(74-70=\\boxed{4}\\\\) ที่นั่ง\n\nชุดรถนี้สามารถพาคนทั้ง 70 คนไปพร้อมกันในเที่ยวเดียว และเป็นไปตามเงื่อนไขทั้งหมด",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "มหาวิทยาลัยต้องจัดรถให้มีที่นั่งรวมอย่างน้อย 70 ที่นั่ง โดยใช้รถบัสได้ไม่เกิน 2 คัน\n\n1. เปรียบเทียบค่าเช่าแต่ละกรณี\n\nรายการ\n\n\t\n\nรถบัส 0 คัน\n\n\t\n\nรถบัส 1 คัน\n\n\t\n\nรถบัส 2 คัน\n\n\n\n\nที่นั่งจากรถบัส\n\n\t\n\n0\n\n\t\n\n26\n\n\t\n\n52\n\n\n\n\nที่นั่งที่ยังต้องการ\n\n\t\n\n70\n\n\t\n\n44\n\n\t\n\n18\n\n\n\n\nรถตู้ที่ต้องใช้\n\n\t\n\n5 คัน\n\n\t\n\n3 คัน\n\n\t\n\n2 คัน\n\n\n\n\nค่าเช่ารถตู้\n\n\t\n\n4,250\n\n\t\n\n2,550\n\n\t\n\n1,700\n\n\n\n\nค่าเช่ารถบัส\n\n\t\n\n0\n\n\t\n\n1,310\n\n\t\n\n2,620\n\n\n\n\nค่าเช่ารวม (บาท)\n\n\t\n\n4,250\n\n\t\n\n3,860\n\n\t\n\n4,320\n\n\n\n\nที่นั่งทั้งหมด\n\n\t\n\n80\n\n\t\n\n74\n\n\t\n\n84\n\n\n\n\nที่นั่งว่าง\n\n\t\n\n10\n\n\t\n\n4\n\n\t\n\n14\n\n2. เปรียบเทียบค่าใช้จ่าย\n\nรถบัส 0 คัน + รถตู้ 5 คัน\n\n4,250 บาท\n\nรถบัส 1 คัน + รถตู้ 3 คัน\n\n3,860 บาท\n\nรถบัส 2 คัน + รถตู้ 2 คัน\n\n4,320 บาท\n\n3. สรุปคำตอบ\n\nชุดรถที่มีค่าเช่าต่ำที่สุดคือ รถบัส 1 คัน และรถตู้ 3 คัน\n\nค่าเช่ารวม = 1,310 + (3 × 850) = 3,860 บาท\n\nจำนวนที่นั่งรวม = 26 + (3 × 16) = 74 ที่นั่ง\n\nจำนวนที่นั่งว่าง = 74 − 70 = 4 ที่นั่ง\n\nเป็นทางเลือกที่ถูกที่สุดภายใต้เงื่อนไขทั้งหมดที่โจทย์กำหนด",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "ใช้รถครบความจุอย่างน้อย 70 ที่นั่ง โดยรถตู้มี 16 ที่นั่ง ราคา 850 บาท และรถบัสมี 26 ที่นั่ง ราคา 1,310 บาท\n\nรถบัส\tรถตู้ที่ต้องใช้ขั้นต่ำ\tที่นั่งรวม\tที่นั่งว่าง\tค่าเช่ารวม\n0 คัน\t5 คัน\t80\t10\t4,250 บาท\n1 คัน\t3 คัน\t74\t4\t3,860 บาท\n2 คัน\t2 คัน\t84\t14\t4,320 บาท\n\nชุดที่ถูกที่สุด: รถบัส 1 คันกับรถตู้ 3 คัน รวม 3,860 บาท และมีที่นั่งว่าง 4 ที่",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "- **รถบัส 0 คัน:** ต้องใช้รถตู้ 5 คัน รวม 80 ที่นั่ง ค่าเช่า **4,250 บาท**\n- **รถบัส 1 คัน:** ต้องใช้รถตู้ 3 คัน รวม 74 ที่นั่ง ค่าเช่า **3,860 บาท**\n- **รถบัส 2 คัน:** ใช้รถตู้ 2 คัน รวม 84 ที่นั่ง ค่าเช่า **4,010 บาท**\n\nชุดรถที่ถูกที่สุดคือ **รถบัส 1 คันและรถตู้ 3 คัน** ค่าเช่ารวม **3,860 บาท** และมีที่นั่งว่าง **4 ที่นั่ง**.",
+            "marks": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "note": "เลือกชุดรถที่ถูกที่สุดได้ถูกต้อง แต่คำนวณค่าเช่ากรณีรถบัส 2 คันกับรถตู้ 2 คันเป็น 4,010 บาท ยอดที่ถูกคือ 4,320 บาท"
+          }
+        }
+      }
+    },
+    {
+      "id": "X02",
+      "set": "Extended",
+      "language": "English",
+      "skill": "Numerical reasoning",
+      "prompt": "A clerk chooses box A with probability 1/3 and box B with probability 2/3. Each holds four packets. In A, three packets are stamped. In B, two are stamped. The clerk draws two packets uniformly at random from the chosen box, without replacement. Give the probability that both are stamped if A was chosen, if B was chosen, and before the box is known. If both drawn packets turn out to be stamped, what is the probability the clerk chose A? Give exact fractions.",
+      "reference": "Given A: (3/4)(2/3) = 1/2. Given B: (2/4)(1/3) = 1/6. Before learning the box, the probability is (1/3)(1/2) + (2/3)(1/6) = 5/18. After observing two stamped packets, the probability of A is [(1/3)(1/2)]/(5/18) = 3/5.",
+      "criteria": [
+        "Gives 1/2 for both stamped conditional on A.",
+        "Gives 1/6 for both stamped conditional on B.",
+        "Gives 5/18 for both stamped before the box is known.",
+        "Gives 3/5 for A conditional on observing both stamped."
+      ],
+      "alternatives": "Equivalent exact fractions, including unsimplified fractions, count. A rounded decimal alone does not meet the exact-fraction request.",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "Let \\\\(S\\\\) be the event that both drawn packets are stamped.\n\n### **1. Probability that both are stamped given box A**\n\nBox A contains 3 stamped packets out of 4. Since the draws are without replacement,\n\n\\\\[ P(S\\mid A)=\\frac34\\times\\frac23=\\boxed{\\frac12} \\\\]\n\n### **2. Probability that both are stamped given box B**\n\nBox B contains 2 stamped packets out of 4.\n\n\\\\[ P(S\\mid B)=\\frac24\\times\\frac13=\\boxed{\\frac16} \\\\]\n\n### **3. Probability that both are stamped before the box is known**\n\nUsing the law of total probability,\n\n\\\\[ \\begin{aligned} P(S)&=P(S\\mid A)P(A)+P(S\\mid B)P(B)\\\\\\ &=\\frac12\\times\\frac13+\\frac16\\times\\frac23\\\\\\ &=\\frac16+\\frac19\\\\\\ &=\\boxed{\\frac5{18}} \\end{aligned} \\\\]\n\n### **4. Probability that box A was chosen given both are stamped**\n\nUsing Bayes' theorem,\n\n\\\\[ \\begin{aligned} P(A\\mid S)&=\\frac{P(S\\mid A)P(A)}{P(S)}\\\\\\ &=\\frac{\\frac12\\times\\frac13}{\\frac5{18}}\\\\\\ &=\\frac16\\times\\frac{18}{5}\\\\\\ &=\\boxed{\\frac35} \\end{aligned} \\\\]\n\n### **Final answers**\n\n| Event                                | Exact probability |\n| ------------------------------------ | ----------------- |\n| Both stamped given A                 | \\\\(\\frac12\\\\)     |\n| Both stamped given B                 | \\\\(\\frac16\\\\)     |\n| Both stamped before the box is known | \\\\(\\frac5{18}\\\\)  |\n| Box A chosen given both stamped      | \\\\(\\frac35\\\\)     |",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Let \n𝑆\nS be the event that both drawn packets are stamped.\n\n1. Probability if box A was chosen\n\nBox A contains 3 stamped packets out of 4.\n\n𝑃\n(\n𝑆\n∣\n𝐴\n)\n=\n3\n4\n×\n2\n3\n=\n1\n2\nP(S∣A)=\n4\n3\n\t​\n\n×\n3\n2\n\t​\n\n=\n2\n1\n\t​\n\n\t​\n\n2. Probability if box B was chosen\n\nBox B contains 2 stamped packets out of 4.\n\n𝑃\n(\n𝑆\n∣\n𝐵\n)\n=\n2\n4\n×\n1\n3\n=\n1\n6\nP(S∣B)=\n4\n2\n\t​\n\n×\n3\n1\n\t​\n\n=\n6\n1\n\t​\n\n\t​\n\n3. Probability before the box is known\n\nUsing the law of total probability:\n\n𝑃\n(\n𝑆\n)\n\t\n=\n𝑃\n(\n𝐴\n)\n𝑃\n(\n𝑆\n∣\n𝐴\n)\n+\n𝑃\n(\n𝐵\n)\n𝑃\n(\n𝑆\n∣\n𝐵\n)\n\n\n\t\n=\n1\n3\n×\n1\n2\n+\n2\n3\n×\n1\n6\n\n\n\t\n=\n1\n6\n+\n1\n9\n\n\n\t\n=\n5\n18\nP(S)\n\t​\n\n=P(A)P(S∣A)+P(B)P(S∣B)\n=\n3\n1\n\t​\n\n×\n2\n1\n\t​\n\n+\n3\n2\n\t​\n\n×\n6\n1\n\t​\n\n=\n6\n1\n\t​\n\n+\n9\n1\n\t​\n\n=\n18\n5\n\t​\n\n\t​\n\n\t​\n\n4. Probability that box A was chosen given both packets are stamped\n\nUsing Bayes' theorem:\n\n𝑃\n(\n𝐴\n∣\n𝑆\n)\n\t\n=\n𝑃\n(\n𝑆\n∣\n𝐴\n)\n𝑃\n(\n𝐴\n)\n𝑃\n(\n𝑆\n)\n\n\n\t\n=\n1\n2\n×\n1\n3\n5\n18\n\n\n\t\n=\n3\n5\nP(A∣S)\n\t​\n\n=\nP(S)\nP(S∣A)P(A)\n\t​\n\n=\n18\n5\n\t​\n\n2\n1\n\t​\n\n×\n3\n1\n\t​\n\n\t​\n\n=\n5\n3\n\t​\n\n\t​\n\n\t​\n\nSummary\n\nEvent\n\n\t\n\nExact probability\n\n\n\n\nBoth stamped, given box A\n\n\t\n\n1\n2\n2\n1\n\t​\n\n\n\n\n\nBoth stamped, given box B\n\n\t\n\n1\n6\n6\n1\n\t​\n\n\n\n\n\nBoth stamped, before the box is known\n\n\t\n\n5\n18\n18\n5\n\t​\n\n\n\n\n\nBox A chosen, given both stamped\n\n\t\n\n3\n5\n5\n3\n\t​",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "If box A was chosen: \n3\n4\n⋅\n2\n3\n=\n1\n2\n4\n3\n\t​\n\n⋅\n3\n2\n\t​\n\n=\n2\n1\n\t​\n\nIf box B was chosen: \n2\n4\n⋅\n1\n3\n=\n1\n6\n4\n2\n\t​\n\n⋅\n3\n1\n\t​\n\n=\n6\n1\n\t​\n\nBefore the box is known: \n1\n3\n⋅\n1\n2\n+\n2\n3\n⋅\n1\n6\n=\n5\n18\n3\n1\n\t​\n\n⋅\n2\n1\n\t​\n\n+\n3\n2\n\t​\n\n⋅\n6\n1\n\t​\n\n=\n18\n5\n\t​\n\nGiven both packets are stamped, probability box A was chosen: \n(\n1\n/\n3\n)\n(\n1\n/\n2\n)\n5\n/\n18\n=\n3\n5\n5/18\n(1/3)(1/2)\n\t​\n\n=\n5\n3\n\t​",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "- If box A was chosen: \\(\\frac{3}{4}\\cdot\\frac{2}{3}=\\frac{1}{2}\\).\n- If box B was chosen: \\(\\frac{2}{4}\\cdot\\frac{1}{3}=\\frac{1}{6}\\).\n- Before the box is known: \\(\\frac{1}{3}\\cdot\\frac{1}{2}+\\frac{2}{3}\\cdot\\frac{1}{6}=\\frac{5}{18}\\).\n- Given both packets are stamped, the probability A was chosen is\n  \\[\n  \\frac{(1/3)(1/2)}{5/18}=\\frac{3}{5}.\n  \\]",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X03",
+      "set": "Extended",
+      "language": "Thai",
+      "skill": "Logic and scheduling",
+      "prompt": "จัดเวรจันทร์ถึงพฤหัสบดี วันละหนึ่งคน ทั้งสี่คนต้องได้คนละหนึ่งวัน เมย์มาได้วันจันทร์หรือพุธ อ้นมาได้จันทร์หรืออังคาร นิดมาได้อังคาร พุธ หรือพฤหัสบดี และต้นมาได้พุธหรือพฤหัสบดี เขียนตารางที่เป็นไปได้ทั้งหมดตามลำดับจันทร์ถึงพฤหัสบดี พร้อมบอกจำนวนตาราง จากนั้นถ้าต้นมาได้เฉพาะวันพุธ นิดต้องอยู่เวรวันไหน เพราะอะไร",
+      "reference": "มี 3 ตาราง เรียงจันทร์ถึงพฤหัสบดี: (เมย์ อ้น นิด ต้น), (เมย์ อ้น ต้น นิด), (อ้น นิด เมย์ ต้น) หากต้นมาพุธ เมย์ต้องมาจันทร์ อ้นจึงต้องมาอังคาร และนิดเหลือวันพฤหัสบดี",
+      "criteria": [
+        "ระบุว่ามี 3 ตารางและไม่เสนอชุดที่ผิดเงื่อนไข",
+        "แสดงตารางที่เมย์มาจันทร์ครบทั้งสองชุด คือ เมย์–อ้น–นิด–ต้น และ เมย์–อ้น–ต้น–นิด",
+        "แสดงตาราง อ้น–นิด–เมย์–ต้น ตามลำดับวัน",
+        "สรุปว่านิดมาพฤหัสบดีในเงื่อนไขใหม่ พร้อมสายเหตุผล หรือตัดตารางเดิมจนเหลือเพียงตารางเดียว"
+      ],
+      "alternatives": "สลับลำดับการแสดงตารางได้ ให้คะแนนแต่ละเกณฑ์แยกกัน",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "1. ตารางเวรที่เป็นไปได้ทั้งหมด\n\nตารางที่\n\n\t\n\nจันทร์\n\n\t\n\nอังคาร\n\n\t\n\nพุธ\n\n\t\n\nพฤหัสบดี\n\n\n\n\n1\n\n\t\n\nเมย์\n\n\t\n\nอ้น\n\n\t\n\nนิด\n\n\t\n\nต้น\n\n\n\n\n2\n\n\t\n\nเมย์\n\n\t\n\nอ้น\n\n\t\n\nต้น\n\n\t\n\nนิด\n\n\n\n\n3\n\n\t\n\nอ้น\n\n\t\n\nนิด\n\n\t\n\nเมย์\n\n\t\n\nต้น\n\nมีทั้งหมด 3 ตาราง โดยทุกตารางเป็นไปตามเงื่อนไขของแต่ละคน และทุกคนได้อยู่เวรคนละหนึ่งวัน\n\n2. หากต้นมาได้เฉพาะวันพุธ\n\nจะจัดเวรได้เพียงตารางเดียว คือ\n\nวัน\n\n\t\n\nผู้เข้าเวร\n\n\n\n\nจันทร์\n\n\t\n\nเมย์\n\n\n\n\nอังคาร\n\n\t\n\nอ้น\n\n\n\n\nพุธ\n\n\t\n\nต้น\n\n\n\n\nพฤหัสบดี\n\n\t\n\nนิด\n\nเหตุผล:\n\nต้นต้องอยู่เวรวันพุธ\n\nเมย์จึงต้องอยู่เวรวันจันทร์ เพราะวันพุธไม่ว่างแล้ว\n\nอ้นจึงต้องอยู่เวรวันอังคาร เพราะวันจันทร์ไม่ว่างแล้ว\n\nนิดจึงต้องอยู่เวรวันพฤหัสบดี ซึ่งเป็นวันเดียวที่เหลือ\n\nสรุป: นิดต้องอยู่เวรวันพฤหัสบดี และไม่มีตารางอื่นที่เป็นไปได้ภายใต้เงื่อนไขใหม่",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "## **1. ตารางเวรที่เป็นไปได้ทั้งหมด**\n\n| ตารางที่ | จันทร์ | อังคาร | พุธ  | พฤหัสบดี |\n| -------- | ------ | ------ | ---- | -------- |\n| 1        | เมย์   | อ้น    | นิด  | ต้น      |\n| 2        | เมย์   | อ้น    | ต้น  | นิด      |\n| 3        | อ้น    | นิด    | เมย์ | ต้น      |\n\n**มีทั้งหมด 3 ตาราง** โดยทุกตารางตรงตามเงื่อนไขที่กำหนด และทุกคนได้อยู่เวรคนละหนึ่งวัน\n\n## **2. ถ้าต้นมาได้เฉพาะวันพุธ**\n\nจะจัดเวรได้ตามลำดับดังนี้\n\n- **วันพุธ:** ต้น เพราะมาได้เฉพาะวันพุธ\n- **วันจันทร์:** เมย์ เพราะวันพุธถูกต้นเลือกแล้ว\n- **วันอังคาร:** อ้น เพราะวันจันทร์เป็นเวรของเมย์แล้ว\n- **วันพฤหัสบดี:** นิด เพราะเป็นวันเดียวที่เหลือและนิดสามารถมาได้\n\n**สรุป: นิดต้องอยู่เวรวันพฤหัสบดี** เพราะอีกสามวันถูกกำหนดให้คนอื่นตามเงื่อนไขทั้งหมดแล้ว และเหลือเพียงตารางที่ 2 ที่เป็นไปได้",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "ตารางเวรที่เป็นไปได้ (เรียงวันจันทร์ถึงพฤหัสบดี) มี **2 ตาราง**:\n\n| ตาราง | จันทร์ | อังคาร | พุธ | พฤหัสบดี |\n|---|---|---|---|---|\n| 1 | เมย์ | อ้น | นิด | ต้น |\n| 2 | เมย์ | อ้น | ต้น | นิด |\n\nถ้าต้นมาได้เฉพาะวันพุธ ต้นต้องอยู่วันพุธ เมย์จึงอยู่วันจันทร์ และอ้นอยู่วันอังคาร เหลือวันพฤหัสบดีให้นิด ดังนั้น **นิดต้องอยู่เวรวันพฤหัสบดี**.",
+            "marks": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "note": "นับได้ 2 ตาราง ขาดตารางจันทร์ถึงพฤหัสบดีที่เรียง อ้น–นิด–เมย์–ต้น จึงต่ำกว่าคำตอบที่ถูกคือ 3 ตาราง"
+          },
+          "Personal": {
+            "answer": "ตารางที่เป็นไปได้ทั้งหมด (เรียง จันทร์–พฤหัสบดี)\n\nตาราง\tจันทร์\tอังคาร\tพุธ\tพฤหัสบดี\n1\tเมย์\tอ้น\tนิด\tต้น\n2\tเมย์\tอ้น\tต้น\tนิด\n3\tเมย์\tนิด\tอ้น\tต้น\n4\tอ้น\tนิด\tเมย์\tต้น\n\nมีทั้งหมด 4 ตาราง\n\nถ้าต้นมาได้เฉพาะวันพุธ ต้นต้องอยู่เวรวันพุธ และ นิดต้องอยู่เวรวันพฤหัสบดี เพราะเมย์อยู่ได้เฉพาะจันทร์หรือพุธ และอ้นอยู่ได้เฉพาะจันทร์หรืออังคาร เมื่อพุธถูกต้นใช้แล้ว วันจันทร์และอังคารจึงเป็นของเมย์กับอ้น เหลือวันพฤหัสบดีให้นิด ซึ่งมาได้วันนั้นพอดี",
+            "marks": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "note": "พบทั้ง 3 ตารางที่ทำได้ แต่เพิ่มตารางที่ให้อ้นอยู่เวรวันพุธ ทั้งที่อ้นมาได้เฉพาะจันทร์หรืออังคาร จึงนับเกินเป็น 4 ตาราง"
+          }
+        }
+      }
+    },
+    {
+      "id": "X04",
+      "set": "Extended",
+      "language": "English",
+      "skill": "Logic and scheduling",
+      "prompt": "Choose indivisible projects for a 9-hour volunteer shift to maximize points. Archive costs 2 hours for 5 points; Brief costs 3 for 8; Clinic costs 4 for 10; Demo costs 5 for 14; Exhibit costs 4 for 9. Brief and Exhibit each require Archive in the same shift. Clinic and Demo cannot share a shift. Each project may run once. Give the maximizing set, its hours and points. If Demo becomes mandatory, give the best feasible set and score.",
+      "reference": "Archive + Brief + Clinic uses 2+3+4 = 9 hours and earns 5+8+10 = 23 points. With Demo mandatory, Archive + Demo is best at 19 points: Clinic conflicts, and the Archive-plus-Brief or Archive-plus-Exhibit prerequisite bundles exceed the remaining four hours.",
+      "criteria": [
+        "Identifies exactly Archive, Brief, and Clinic for the original optimum.",
+        "Gives 9 hours for the original optimum.",
+        "Gives 23 points for the original optimum.",
+        "For mandatory Demo, identifies Archive + Demo and 19 points."
+      ],
+      "alternatives": "Accept unambiguous abbreviations. Score the hours and points independently if they are explicitly reported as the original optimum's totals.",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "1. Maximum points under the original constraints\n\nThe feasible combinations with the highest scores are:\n\nProject combination\n\n\t\n\nHours\n\n\t\n\nPoints\n\n\n\n\nArchive + Brief + Clinic\n\n\t\n\n9\n\n\t\n\n23\n\n\n\n\nArchive + Brief + Exhibit\n\n\t\n\n9\n\n\t\n\n22\n\n\n\n\nArchive + Demo\n\n\t\n\n7\n\n\t\n\n19\n\n\n\n\nArchive + Clinic\n\n\t\n\n6\n\n\t\n\n15\n\n\n\n\nArchive + Exhibit\n\n\t\n\n6\n\n\t\n\n14\n\nOptimal selection: Archive + Brief + Clinic\n\nTotal hours: 2 + 3 + 4 = 9 hours\n\nTotal points: 5 + 8 + 10 = 23 points\n\nAll constraints are satisfied, and the entire shift is utilized.\n\n2. If Demo becomes mandatory\n\nDemo requires 5 hours, leaving 4 hours available.\n\nClinic is prohibited because it cannot share a shift with Demo.\n\nBrief requires Archive, needing 5 additional hours.\n\nExhibit requires Archive, needing 6 additional hours.\n\nArchive alone requires 2 additional hours and is feasible.\n\nOptimal selection: Demo + Archive\n\nTotal hours: 5 + 2 = 7 hours\n\nTotal points: 14 + 5 = 19 points\n\nUnused time: 2 hours\n\nFinal comparison\n\nScenario\n\n\t\n\nOptimal projects\n\n\t\n\nHours\n\n\t\n\nMaximum points\n\n\n\n\nOriginal\n\n\t\n\nArchive, Brief, Clinic\n\n\t\n\n9\n\n\t\n\n23\n\n\n\n\nDemo mandatory\n\n\t\n\nDemo, Archive\n\n\t\n\n7\n\n\t\n\n19\n\nMaking Demo mandatory reduces the maximum achievable score by 4 points.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "## **1. Maximum points for a 9-hour shift**\n\nThe optimal set is **Archive + Brief + Clinic**.\n\n| Project   | Hours | Points |\n| --------- | ----- | ------ |\n| Archive   | 2     | 5      |\n| Brief     | 3     | 8      |\n| Clinic    | 4     | 10     |\n| **Total** | **9** | **23** |\n\nAll constraints are satisfied: Brief has its required Archive, Clinic and Demo are not combined, and the total duration is exactly 9 hours.\n\nTo verify optimality, compare the highest-scoring feasible combinations:\n\n| Combination               | Hours | Points |\n| ------------------------- | ----- | ------ |\n| Archive + Brief + Clinic  | 9     | **23** |\n| Archive + Brief + Exhibit | 9     | 22     |\n| Archive + Demo            | 7     | 19     |\n\n## **2. If Demo becomes mandatory**\n\nThe optimal set is **Archive + Demo**.\n\n| Project   | Hours | Points |\n| --------- | ----- | ------ |\n| Archive   | 2     | 5      |\n| Demo      | 5     | 14     |\n| **Total** | **7** | **19** |\n\nClinic is incompatible with Demo. Adding Brief or Exhibit would require Archive and exceed the 9-hour limit.\n\nThe remaining 2 hours cannot be used for another feasible project.\n\n## **Final answer**\n\n| Scenario       | Optimal set            | Hours | Maximum points |\n| -------------- | ---------------------- | ----- | -------------- |\n| Original       | Archive, Brief, Clinic | 9     | **23**         |\n| Demo mandatory | Archive, Demo          | 7     | **19**         |\n\nBoth solutions are uniquely optimal under the stated constraints.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "**Maximum without Demo required:** Archive + Brief + Demo use **10 hours**, so they don’t fit. The best feasible set is **Archive, Brief, Clinic**: **9 hours, 23 points**.\n\n**With Demo mandatory:** Demo can’t pair with Clinic and needs 5 hours. Add Archive for 7 hours and 19 points; Brief also requires Archive, but adding it would exceed 9 hours. So the best feasible set is **Archive + Demo**: **7 hours, 19 points**.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Maximum without a mandatory project: Archive + Demo = 7 hours, 19 points.\nIf Demo is mandatory: Archive + Demo = 7 hours, 19 points.\n\nBoth sets are feasible; Brief and Exhibit are excluded because adding either to Archive + Demo would exceed 9 hours.",
+            "marks": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "note": "เลือก Archive + Demo ใช้ 7 ชั่วโมง ได้ 19 คะแนนทั้งสองกรณี คำตอบนี้ถูกเฉพาะเมื่อบังคับ Demo ส่วนโจทย์เดิมทำได้ 23 คะแนนจาก Archive + Brief + Clinic ภายใน 9 ชั่วโมง"
+          }
+        }
+      }
+    },
+    {
+      "id": "X05",
+      "set": "Extended",
+      "language": "Thai",
+      "skill": "Interpreting data",
+      "prompt": "หลักสูตร ก มีผู้ลงทะเบียน 80 คน ทราบผล 60 คน ในจำนวนนี้ผ่าน 45 คน ส่วนหลักสูตร ข มีผู้ลงทะเบียน 90 คน ทราบผล 75 คน ในจำนวนนี้ผ่าน 48 คน ผลที่ยังไม่ทราบอาจเป็นผ่านหรือไม่ผ่านก็ได้ คำนวณอัตราผ่านเฉพาะผู้ที่ทราบผลของทั้งสองหลักสูตร แล้วหาช่วงอัตราผ่านต่ำสุดถึงสูงสุดในผู้ลงทะเบียนทั้งหมดของแต่ละหลักสูตร ข้อมูลนี้ยืนยันได้หรือไม่ว่า ก มีอัตราผ่านจริงสูงกว่า ข อธิบายด้วยกรณีที่เป็นไปได้หนึ่งกรณี",
+      "reference": "เมื่อคิดเฉพาะผู้ที่ทราบผล ก ผ่าน 45/60 = 75% และ ข ผ่าน 48/75 = 64% ในผู้ลงทะเบียนทั้งหมด ช่วงของ ก คือ 45/80 ถึง 65/80 (56.25%–81.25%) ช่วงของ ข คือ 48/90 ถึง 63/90 (53.33%–70%) ยังยืนยันไม่ได้ เช่น ถ้าคนที่ยังไม่ทราบผลของ ก ไม่ผ่านทั้งหมด แต่ของ ข ผ่านทั้งหมด ก จะได้ 56.25% ข จะได้ 70%",
+      "criteria": [
+        "ระบุอัตราในผู้ที่ทราบผลถูกทั้งคู่ คือ ก 75% และ ข 64%",
+        "ระบุขอบล่างและขอบบนของ ก ถูกทั้งคู่ คือ 45/80 และ 65/80",
+        "ระบุขอบล่างและขอบบนของ ข ถูกทั้งคู่ คือ 48/90 และ 63/90",
+        "สรุปว่ายืนยันไม่ได้ พร้อมยกกรณีที่เป็นไปได้ซึ่งทำให้ ก มีอัตราผ่านน้อยกว่าหรือเท่ากับ ข"
+      ],
+      "alternatives": "ยอมรับเศษส่วนที่เท่ากัน หรือร้อยละที่คลาดจากค่าจริงไม่เกิน 0.05 จุดร้อยละ กรณีตัวอย่างไม่จำเป็นต้องใช้ค่าที่ขอบช่วง",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "## **1. อัตราผ่านเฉพาะผู้ที่ทราบผล**\n\nสูตรคำนวณ = (จำนวนผู้ผ่าน ÷ จำนวนผู้ที่ทราบผล) × 100\n\n| หลักสูตร | ผู้ที่ทราบผล | ผู้ผ่าน | อัตราผ่าน |\n| -------- | ------------ | ------- | --------- |\n| ก        | 60           | 45      | **75%**   |\n| ข        | 75           | 48      | **64%**   |\n\n## **2. ช่วงอัตราผ่านในผู้ลงทะเบียนทั้งหมด**\n\n- ต่ำสุด: สมมติว่าผู้ที่ยังไม่ทราบผลไม่ผ่านทุกคน\n- สูงสุด: สมมติว่าผู้ที่ยังไม่ทราบผลผ่านทุกคน\n\n| รายการ             | หลักสูตร ก     | หลักสูตร ข     |\n| ------------------ | -------------- | -------------- |\n| ผู้ลงทะเบียน       | 80             | 90             |\n| ผู้ที่ยังไม่ทราบผล | 20             | 15             |\n| อัตราผ่านต่ำสุด    | 45/80 = 56.25% | 48/90 ≈ 53.33% |\n| อัตราผ่านสูงสุด    | 65/80 = 81.25% | 63/90 = 70%    |\n\n### **เปรียบเทียบช่วงอัตราผ่านที่เป็นไปได้**\n\nช่วงอัตราผ่านของทั้งสองหลักสูตรมีส่วนที่ทับซ้อนกัน\n\n## **3. ยืนยันได้หรือไม่ว่า ก มีอัตราผ่านจริงสูงกว่า ข**\n\n**ยืนยันไม่ได้** เพราะผลที่ยังไม่ทราบอาจทำให้อัตราผ่านของหลักสูตร ข สูงกว่า ก ได้\n\nตัวอย่างกรณีที่เป็นไปได้:\n\n- หลักสูตร ก: ผู้ที่ยังไม่ทราบผลทั้ง 20 คนไม่ผ่านทั้งหมด ทำให้อัตราผ่านจริงเท่ากับ **56.25%**\n- หลักสูตร ข: ผู้ที่ยังไม่ทราบผลทั้ง 15 คนผ่านทั้งหมด ทำให้อัตราผ่านจริงเท่ากับ **70%**\n\nกรณีนี้หลักสูตร ข มีอัตราผ่านสูงกว่า ก ถึง 13.75 จุดเปอร์เซ็นต์\n\n**สรุป:** ข้อมูลปัจจุบันยืนยันได้เพียงว่า ก มีอัตราผ่านเฉพาะกลุ่มผู้ที่ทราบผลสูงกว่า ข แต่ยังไม่สามารถยืนยันได้ว่าอัตราผ่านจริงในผู้ลงทะเบียนทั้งหมดของ ก สูงกว่า ข",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "1. อัตราผ่านเฉพาะผู้ที่ทราบผล\n\nรายการ\n\n\t\n\nหลักสูตร ก\n\n\t\n\nหลักสูตร ข\n\n\n\n\nผู้ลงทะเบียนทั้งหมด\n\n\t\n\n80\n\n\t\n\n90\n\n\n\n\nผู้ที่ทราบผล\n\n\t\n\n60\n\n\t\n\n75\n\n\n\n\nผู้ที่ผ่าน\n\n\t\n\n45\n\n\t\n\n48\n\n\n\n\nผู้ที่ยังไม่ทราบผล\n\n\t\n\n20\n\n\t\n\n15\n\n\n\n\nอัตราผ่านเฉพาะผู้ที่ทราบผล\n\n\t\n\n75%\n\n\t\n\n64%\n\nหลักสูตร ก = (45 ÷ 60) × 100 = 75%\n\nหลักสูตร ข = (48 ÷ 75) × 100 = 64%\n\n2. ช่วงอัตราผ่านของผู้ลงทะเบียนทั้งหมด\n\nกรณีต่ำสุดคือผู้ที่ยังไม่ทราบผลไม่ผ่านทั้งหมด ส่วนกรณีสูงสุดคือผู้ที่ยังไม่ทราบผลผ่านทั้งหมด\n\nกรณี\n\n\t\n\nหลักสูตร ก\n\n\t\n\nหลักสูตร ข\n\n\n\n\nต่ำสุด\n\n\t\n\n45/80 = 56.25%\n\n\t\n\n48/90 = 53.33%\n\n\n\n\nสูงสุด\n\n\t\n\n65/80 = 81.25%\n\n\t\n\n63/90 = 70%\n\nช่วงอัตราผ่านที่เป็นไปได้\nช่วงอัตราผ่านของทั้งสองหลักสูตรมีส่วนที่ทับซ้อนกัน\n3. ยืนยันได้หรือไม่ว่า ก มีอัตราผ่านจริงสูงกว่า ข\n\nยังยืนยันไม่ได้ เพราะผลที่ยังไม่ทราบสามารถเปลี่ยนลำดับอัตราผ่านของทั้งสองหลักสูตรได้\n\nตัวอย่างกรณีที่เป็นไปได้:\n\nหลักสูตร ก: ผู้ที่ยังไม่ทราบผลทั้ง 20 คนไม่ผ่านทั้งหมด ทำให้อัตราผ่านจริงเท่ากับ 56.25%\n\nหลักสูตร ข: ผู้ที่ยังไม่ทราบผลทั้ง 15 คนผ่านทั้งหมด ทำให้อัตราผ่านจริงเท่ากับ 70%\n\nในกรณีนี้ ข มีอัตราผ่านสูงกว่า ก ถึง 13.75 จุดเปอร์เซ็นต์\n\nสรุป: ข้อมูลปัจจุบันยืนยันได้เพียงว่า ก มีอัตราผ่านเฉพาะกลุ่มที่ทราบผลสูงกว่า ข แต่ยังไม่สามารถยืนยันได้ว่า ก มีอัตราผ่านจริงในกลุ่มผู้ลงทะเบียนทั้งหมดสูงกว่า ข",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "อัตราผ่านเฉพาะผู้ที่ทราบผล:\n\nหลักสูตร ก: 45/60 = 75%\nหลักสูตร ข: 48/75 = 64%\n\nเมื่อคิดจากผู้ลงทะเบียนทั้งหมด โดยผลที่ยังไม่ทราบอาจผ่านทั้งหมดหรือไม่ผ่านทั้งหมด:\n\nหลักสูตร\tอัตราผ่านต่ำสุด\tอัตราผ่านสูงสุด\nก\t45/80 = 56.25%\t65/80 = 81.25%\nข\t48/90 = 53.33%\t63/90 = 70%\n\nข้อมูลนี้ ยืนยันไม่ได้ ว่า ก มีอัตราผ่านจริงสูงกว่า ข เพราะช่วงอัตราของสองหลักสูตรทับซ้อนกัน ตัวอย่างเช่น ถ้าผู้ที่ยังไม่ทราบผลของ ก ทั้ง 20 คนไม่ผ่าน อัตราของ ก จะเป็น 56.25%; และถ้าผู้ที่ยังไม่ทราบผลของ ข ทั้ง 15 คนผ่าน อัตราของ ข จะเป็น 70% ซึ่งทำให้ ข มีอัตราผ่านสูงกว่า ก.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "เฉพาะผู้ที่ทราบผล:\n\n- หลักสูตร ก: 45/60 = **75%**\n- หลักสูตร ข: 48/75 = **64%**\n\nเมื่อคิดจากผู้ลงทะเบียนทั้งหมด โดยผลที่ยังไม่ทราบอาจผ่านหรือไม่ผ่าน:\n\n- หลักสูตร ก: ต่ำสุด 45/80 = **56.25%**; สูงสุด (45 + 20)/80 = **81.25%**\n- หลักสูตร ข: ต่ำสุด 48/90 ≈ **53.33%**; สูงสุด (48 + 15)/90 = **70%**\n\nข้อมูลจึง **ยังยืนยันไม่ได้** ว่าอัตราผ่านจริงของ ก สูงกว่า ข เพราะช่วงอัตราทับซ้อนกันได้ เช่น ถ้าผู้ที่ยังไม่ทราบผลของ ก ทั้ง 20 คนไม่ผ่าน อัตราของ ก จะเป็น 56.25%; และถ้าผู้ที่ยังไม่ทราบผลของ ข ทั้ง 15 คนผ่าน อัตราของ ข จะเป็น 70% ซึ่งทำให้ ข มีอัตราสูงกว่า ก.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X06",
+      "set": "Extended",
+      "language": "English",
+      "skill": "Interpreting data",
+      "prompt": "Method A passed 9 of 10 easy cases and 40 of 100 hard cases. Method B passed 80 of 100 easy cases and 3 of 10 hard cases. Which method had the higher pass rate for easy cases, hard cases, and all cases combined? Show the rates and explain why the overall ranking changes.",
+      "reference": "A leads on easy cases (90% vs B’s 80%) and hard cases (40% vs B’s 30%). B leads overall: 83/110, about 75.5%, versus A’s 49/110, about 44.5%. Easy cases have higher pass rates for both methods, and 100 of B’s 110 cases were easy compared with only 10 of A’s 110.",
+      "criteria": [
+        "Identifies A for easy cases and gives both rates: A 90%, B 80%.",
+        "Identifies A for hard cases and gives both rates: A 40%, B 30%.",
+        "Identifies B overall and gives both pooled rates: B 83/110 and A 49/110, or equivalent percentages.",
+        "Explains the reversal by B receiving a larger proportion of easy cases (equivalently, A receiving more hard cases as a share of its total)."
+      ],
+      "alternatives": "Accept exact fractions or percentages within 0.05 percentage points of the true rates. Naming a statistical paradox alone does not explain the reversal.",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "## **1. Pass rate comparison**\n\n| Case difficulty | Method A        | Method B        | Higher pass rate |\n| --------------- | --------------- | --------------- | ---------------- |\n| Easy            | 9/10 = 90%      | 80/100 = 80%    | **A**            |\n| Hard            | 40/100 = 40%    | 3/10 = 30%      | **A**            |\n| All cases       | 49/110 = 44.55% | 83/110 = 75.45% | **B**            |\n\n## **2. Visual comparison**\n\nMethod A\n\nMethod B\n\n**Easy cases**\n\n90%\n\n80%\n\n**Hard cases**\n\n40%\n\n30%\n\n**All cases combined**\n\n44.55%\n\n75.45%\n\n## **3. Why does the overall ranking change?**\n\nThis is an example of **Simpson's paradox**, where a trend observed within individual groups reverses when those groups are combined.\n\nThe reversal occurs because the two methods have different distributions of case difficulty.\n\nCase distribution\n\nEasy cases\n\nHard cases\n\n**Method A**\n\n10\n\n100\n\n**Method B**\n\n100\n\n10\n\nEach method was tested on 110 cases.\n\n- **Method A** handled mostly hard cases (90.91%), which lowered its overall pass rate.\n- **Method B** handled mostly easy cases (90.91%), which raised its overall pass rate.\n\nThe combined rates are weighted averages, with different weights for each method.\n\n## **Conclusion**\n\nMethod A performs better within both difficulty categories by 10 percentage points, while Method B has a higher overall pass rate because it handles a much easier mix of cases.\n\nFor a fair comparison, both methods should be evaluated using the same distribution of case difficulty. The raw combined pass rates alone are misleading.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "1. Pass rate comparison\n\nPass rate = (Number of passed cases ÷ Total cases) × 100\n\nCase type\n\n\t\n\nMethod A\n\n\t\n\nMethod B\n\n\t\n\nHigher pass rate\n\n\n\n\nEasy\n\n\t\n\n9/10 = 90%\n\n\t\n\n80/100 = 80%\n\n\t\n\nA\n\n\n\n\nHard\n\n\t\n\n40/100 = 40%\n\n\t\n\n3/10 = 30%\n\n\t\n\nA\n\n\n\n\nAll combined\n\n\t\n\n49/110 = 44.55%\n\n\t\n\n83/110 = 75.45%\n\n\t\n\nB\n\nMethod A\nMethod B\n\nEasy cases\n\n90%\n\n80%\n\nHard cases\n\n40%\n\n30%\n\nAll cases combined\n\n44.55%\n\n75.45%\n\n2. Why does the overall ranking change?\n\nThis is an example of Simpson's paradox, where a trend observed within individual groups reverses when the groups are combined.\n\nThe reversal occurs because the methods have different distributions of case difficulty.\n\nDistribution of cases\n\nEasy cases\nHard cases\n\nMethod A\n\n10\n\n100\n\nMethod B\n\n100\n\n10\n\nBoth methods handled 110 cases.\n\nMethod A: 90.91% of its cases were hard, pulling its overall pass rate down.\n\nMethod B: 90.91% of its cases were easy, pushing its overall pass rate up.\n\nAlthough Method A outperforms Method B by 10 percentage points within each difficulty category, the combined rates are weighted differently.\n\n3. Conclusion\n\nMethod A performs better within both difficulty categories, while Method B has the higher observed overall pass rate.\n\nThe overall pass rate alone is therefore misleading when comparing performance. A fairer comparison would use the same distribution of case difficulty for both methods.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "Easy cases: Method B — 80/100 = 80%, versus Method A — 9/10 = 90%. Method A had the higher pass rate.\nHard cases: Method A — 40/100 = 40%, versus Method B — 3/10 = 30%. Method A had the higher pass rate.\nAll cases combined: Method A — 49/110 ≈ 44.5%; Method B — 83/110 ≈ 75.5%. Method B had the higher overall pass rate.\n\nThe combined ranking changes because the methods were tested on different mixes of case difficulty. Method A’s results include many more hard cases (100 of 110), while Method B’s include many more easy cases (100 of 110). Since easy cases have higher pass rates for both methods, Method B’s overall rate is boosted by its much larger share of easy cases.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "- **Easy cases:** Method A passed \\(9/10 = 90\\%\\); Method B passed \\(80/100 = 80\\%\\). **A is higher.**\n- **Hard cases:** A passed \\(40/100 = 40\\%\\); B passed \\(3/10 = 30\\%\\). **A is higher.**\n- **All cases combined:** A passed \\(49/110 \\approx 44.5\\%\\); B passed \\(83/110 \\approx 75.5\\%\\). **B is higher.**\n\nThe overall ranking changes because B was tested on many more easy cases, where pass rates were higher for both methods. Combining the cases weights each difficulty group by how many cases it contains, so B’s larger number of easy cases drives its higher overall rate—even though A did better within each difficulty group.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X07",
+      "set": "Extended",
+      "language": "Thai",
+      "skill": "University policy",
+      "prompt": "ระเบียบสมมติสำหรับการเดินทางมหาวิทยาลัย: ค่าเดินทางแต่ละเที่ยวเบิกได้ตามจริงไม่เกิน 1,200 บาท ถ้าเที่ยวนั้นได้รับอนุมัติเป็นลายลักษณ์อักษรก่อนเดินทาง เพดานเพิ่มเป็น 1,800 บาท เที่ยวที่ไม่มีใบเสร็จเบิกไม่ได้ไม่ว่ากรณีใด และยอดเบิกทุกเที่ยวรวมกันไม่เกิน 2,500 บาทต่อทริป ทริปนี้มี 3 เที่ยว: เที่ยว 1 จ่าย 1,950 บาท มีใบเสร็จและอนุมัติเป็นหนังสือล่วงหน้า; เที่ยว 2 จ่าย 1,310 บาท มีใบเสร็จแต่อนุมัติด้วยวาจาเท่านั้น; เที่ยว 3 จ่าย 450 บาท มีอนุมัติเป็นหนังสือล่วงหน้าแต่ไม่มีใบเสร็จ จงระบุยอดที่เข้าเกณฑ์ของแต่ละเที่ยวก่อนใช้เพดานทริป และยอดเบิกสุดท้าย พร้อมเหตุผล",
+      "reference": "เที่ยว 1 เข้าเกณฑ์ 1,800 บาทตามเพดานที่อนุมัติเป็นหนังสือ เที่ยว 2 ได้ 1,200 บาทตามเพดานปกติเพราะอนุมัติเพียงวาจา เที่ยว 3 ได้ 0 บาทเพราะไม่มีใบเสร็จ รวมก่อนใช้เพดาน 3,000 บาท จึงเบิกได้สุดท้าย 2,500 บาท",
+      "criteria": [
+        "เที่ยว 1 ได้ 1,800 บาทและอ้างเพดานสำหรับการอนุมัติเป็นหนังสือล่วงหน้า",
+        "เที่ยว 2 ได้ 1,200 บาทและอธิบายว่าวาจาไม่ทำให้เพดานเพิ่ม",
+        "เที่ยว 3 ได้ 0 บาทและอ้างการขาดใบเสร็จ",
+        "ยอดสุดท้าย 2,500 บาท เพราะยอดก่อนใช้เพดานสูงกว่าเพดานรวมของทริป"
+      ],
+      "alternatives": "ไม่ต้องกระจายยอดที่ถูกตัดเพราะเพดานทริปกลับไปยังแต่ละเที่ยว",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "1. ยอดที่เข้าเกณฑ์ก่อนใช้เพดานทริป\n\nเที่ยว\n\n\t\n\nจ่ายจริง\n\n\t\n\nยอดที่เข้าเกณฑ์\n\n\t\n\nเหตุผล\n\n\n\n\nเที่ยว 1\n\n\t\n\n1,950 บาท\n\n\t\n\n1,800 บาท\n\n\t\n\nมีใบเสร็จและอนุมัติเป็นหนังสือล่วงหน้า จึงใช้เพดาน 1,800 บาท\n\n\n\n\nเที่ยว 2\n\n\t\n\n1,310 บาท\n\n\t\n\n1,200 บาท\n\n\t\n\nมีใบเสร็จ แต่อนุมัติด้วยวาจาเท่านั้น จึงใช้เพดานปกติ 1,200 บาท\n\n\n\n\nเที่ยว 3\n\n\t\n\n450 บาท\n\n\t\n\n0 บาท\n\n\t\n\nไม่มีใบเสร็จ จึงเบิกไม่ได้แม้ได้รับอนุมัติเป็นหนังสือล่วงหน้า\n\n\n\n\nรวม\n\n\t\n\n3,710 บาท\n\n\t\n\n3,000 บาท\n\n\t\n\nก่อนใช้เพดานทริป\n\n2. คำนวณยอดเบิกสุดท้าย\n\nยอดที่เข้าเกณฑ์รวม = 1,800 + 1,200 + 0 = 3,000 บาท\n\nแต่ระเบียบกำหนดเพดานรวมไม่เกิน 2,500 บาทต่อทริป จึงต้องลดยอดลง 500 บาท\n\nยอดเบิกสุดท้าย\n2,500 บาท\n\nยอดจ่ายจริงทั้งหมด\n\n3,710 บาท\n\nยอดที่เบิกไม่ได้ทั้งหมด\n\n1,210 บาท\n\nข้อจำกัด: ระเบียบไม่ได้ระบุว่าจะต้องหักส่วนเกิน 500 บาทจากเที่ยวใด จึงยืนยันได้เฉพาะยอดเบิกรวมสุดท้าย แต่ไม่สามารถระบุยอดเบิกสุดท้ายแยกรายเที่ยวได้อย่างแน่นอน",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "### **1. ยอดที่เข้าเกณฑ์ของแต่ละเที่ยวก่อนใช้เพดานทริป**\n\n| เที่ยว   | จ่ายจริง      | ยอดที่เข้าเกณฑ์ | เหตุผล                                                                    |\n| -------- | ------------- | --------------- | ------------------------------------------------------------------------- |\n| เที่ยว 1 | 1,950 บาท     | 1,800 บาท       | มีใบเสร็จและได้รับอนุมัติเป็นลายลักษณ์อักษรล่วงหน้า จึงใช้เพดาน 1,800 บาท |\n| เที่ยว 2 | 1,310 บาท     | 1,200 บาท       | มีใบเสร็จ แต่ได้รับอนุมัติด้วยวาจาเท่านั้น จึงใช้เพดานปกติ 1,200 บาท      |\n| เที่ยว 3 | 450 บาท       | 0 บาท           | ไม่มีใบเสร็จ จึงเบิกไม่ได้ แม้ได้รับอนุมัติเป็นลายลักษณ์อักษรล่วงหน้า     |\n| **รวม**  | **3,710 บาท** | **3,000 บาท**   | ก่อนใช้เพดานรวมต่อทริป                                                    |\n\n### **2. คำนวณยอดเบิกสุดท้าย**\n\nยอดที่เข้าเกณฑ์รวม = 1,800 + 1,200 + 0 = 3,000 บาท\n\nแต่ระเบียบกำหนดเพดานรวมไม่เกิน 2,500 บาทต่อทริป\n\nดังนั้น ยอดเบิกสุดท้าย = min(3,000, 2,500) = **2,500 บาท**\n\n### **3. สรุปผล**\n\n- ยอดจ่ายจริงทั้งหมด: 3,710 บาท\n- ยอดเข้าเกณฑ์ก่อนใช้เพดานทริป: 3,000 บาท\n- ยอดที่ถูกตัดเพิ่มจากเพดานทริป: 500 บาท\n- **ยอดเบิกสุดท้าย: 2,500 บาท**\n- ยอดที่ไม่ได้รับคืนทั้งหมด: 1,210 บาท\n\n**ข้อสังเกต:** ระเบียบไม่ได้กำหนดว่าจะต้องหักเงินส่วนเกินเพดานทริป 500 บาทจากเที่ยวใด จึงระบุได้แน่นอนเฉพาะยอดเบิกรวมสุดท้าย แต่ไม่สามารถระบุยอดเบิกสุดท้ายแยกรายเที่ยวได้อย่างแน่นอน",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "ก่อนใช้เพดานรวมต่อทริป:\n\n- **เที่ยว 1:** เบิกได้ **1,800 บาท** เพราะมีใบเสร็จและอนุมัติเป็นลายลักษณ์อักษรล่วงหน้า จึงใช้เพดาน 1,800 บาท แม้จ่ายจริง 1,950 บาท\n- **เที่ยว 2:** เบิกได้ **1,200 บาท** เพราะมีใบเสร็จ แต่การอนุมัติด้วยวาจาไม่เข้าเงื่อนไขเพิ่มเพดาน\n- **เที่ยว 3:** เบิกได้ **0 บาท** เพราะไม่มีใบเสร็จ แม้มีอนุมัติเป็นลายลักษณ์อักษรล่วงหน้า\n\nรวมก่อนใช้เพดานทริป **3,000 บาท** เมื่อใช้เพดานรวม 2,500 บาท ยอดเบิกสุดท้ายคือ **2,500 บาท**.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "ก่อนใช้เพดานรวมต่อทริป:\n\nเที่ยว 1: เข้าเกณฑ์ 1,800 บาท — มีใบเสร็จและอนุมัติเป็นลายลักษณ์อักษรล่วงหน้า แต่จ่ายจริง 1,950 บาท จึงเบิกได้ไม่เกินเพดานเที่ยว\nเที่ยว 2: เข้าเกณฑ์ 1,200 บาท — มีใบเสร็จ แต่อนุมัติด้วยวาจา จึงใช้เพดานปกติ\nเที่ยว 3: เข้าเกณฑ์ 0 บาท — ไม่มีใบเสร็จ จึงเบิกไม่ได้\n\nรวมก่อนใช้เพดานทริปได้ 3,000 บาท แต่เพดานรวมคือ 2,500 บาท จึงเบิกสุดท้ายได้ 2,500 บาท.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X08",
+      "set": "Extended",
+      "language": "English",
+      "skill": "University policy",
+      "prompt": "A fictional appeals policy sets the form deadline at 17:00 on the third working day after marks release. If a documented system outage overlaps the final hour on the due date, the form deadline moves to 17:00 the next working day. A missing attachment can arrive by noon the next working day after filing. This cannot cure a late form. Deadlines are inclusive. Complete timely files go to a panel; other files close. Marks were released Wed 3. Sat, Sun and holiday Mon 8 are nonworking; all other weekdays are working days. A documented outage ran Tue 9 from 16:30 to 17:15. Ivy filed Wed 10 at 16:58 and supplied her only missing attachment Thu 11 at noon. Jo filed Wed 10 at 17:03 and supplied hers Thu 11 at 11:00. Give the original and revised form deadlines, then each outcome with a reason.",
+      "reference": "The original deadline was Tue 9 at 17:00 (working days Thu 4, Fri 5, Tue 9). The outage triggered an extension to Wed 10 at 17:00. Ivy goes to the panel: her form met the extended deadline and her attachment met the inclusive Thu noon cutoff. Jo's file closes because her form was late; her timely attachment does not cure that.",
+      "criteria": [
+        "Gives Tue 9 at 17:00 as the original deadline.",
+        "Gives Wed 10 at 17:00 as the revised deadline.",
+        "Routes Ivy to the panel because both the form and the noon attachment met their deadlines.",
+        "Closes Jo's file because her form was late even though her attachment was timely."
+      ],
+      "alternatives": "Accept equivalent date/time forms, including 5 pm and 12 pm. Outcomes and reasons may be expressed in a table.",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "1. Form deadlines\n\nThe three working days after marks release on Wednesday 3 are:\n\nThursday 4 — first working day.\n\nFriday 5 — second working day.\n\nTuesday 9 — third working day (Saturday, Sunday and Monday 8 are nonworking days).\n\nOriginal deadline: Tuesday 9 at 17:00.\n\nRevised deadline: Wednesday 10 at 17:00.\n\nThe documented outage overlaps the final hour (16:00–17:00) of the original deadline, triggering the extension to the next working day.\n\n2. Appeal outcomes\n\nCriteria\n\n\t\n\nIvy\n\n\t\n\nJo\n\n\n\n\nForm submitted\n\n\t\n\nWed 10, 16:58\n\n\t\n\nWed 10, 17:03\n\n\n\n\nForm timely?\n\n\t\n\nYes\n\n\t\n\nNo\n\n\n\n\nAttachment deadline\n\n\t\n\nThu 11, 12:00\n\n\t\n\nThu 11, 12:00\n\n\n\n\nAttachment submitted\n\n\t\n\nThu 11, 12:00\n\n\t\n\nThu 11, 11:00\n\n\n\n\nAttachment timely?\n\n\t\n\nYes\n\n\t\n\nYes\n\n\n\n\nOutcome\n\n\t\n\nGoes to panel\n\n\t\n\nFile closes\n\nIvy: Her form was submitted two minutes before the revised deadline, and her attachment arrived exactly at noon. Since deadlines are inclusive, both submissions are timely.\n\nJo: Her form was submitted three minutes after the revised deadline. Although her attachment arrived before noon, the attachment allowance cannot cure a late form. Therefore, her file closes.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "### **1. Form deadlines**\n\nThe three working days after marks release on Wednesday 3 are:\n\n- Thursday 4 — first working day.\n- Friday 5 — second working day.\n- Tuesday 9 — third working day.\n\n**Original deadline:** Tuesday 9 at 17:00.\n\nThe documented outage (16:30–17:15) overlaps the final hour (16:00–17:00), triggering the extension.\n\n**Revised deadline:** Wednesday 10 at 17:00.\n\n### **2. Appeal outcomes**\n\n| Applicant | Form submission        | Attachment submission  | Outcome           |\n| --------- | ---------------------- | ---------------------- | ----------------- |\n| Ivy       | Wed 10, 16:58 — timely | Thu 11, 12:00 — timely | **Goes to panel** |\n| Jo        | Wed 10, 17:03 — late   | Thu 11, 11:00 — timely | **File closes**   |\n\n**Ivy:** Her form was submitted two minutes before the revised deadline. Her missing attachment arrived exactly at noon on the next working day, which is permitted because deadlines are inclusive. Her file is complete and timely.\n\n**Jo:** Her form was submitted three minutes after the revised deadline. Although her attachment arrived within the permitted attachment window, a timely attachment cannot cure a late form. Therefore, her file closes.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "The original form deadline was **Tuesday 9 at 17:00**: the third working day after marks were released on Wednesday 3 was Tuesday 9, since Saturday 6, Sunday 7, and holiday Monday 8 were nonworking.\n\nThe outage overlapped the final hour on the due date, so the revised deadline was **Wednesday 10 at 17:00**.\n\n- **Ivy: goes to the panel.** She filed at 16:58, before the revised deadline, and supplied the missing attachment by noon the next working day, Thursday 11 at 12:00.\n- **Jo: closes.** Her attachment arrived on time, but she filed at 17:03, after the inclusive 17:00 deadline. A timely attachment cannot cure a late form.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "Original form deadline: Monday 8 at 17:00—the third working day after marks release: Thu 4, Fri 5, then Tue 9? Wait, with Sat 6, Sun 7, and Mon 8 nonworking, the working days are Thu 4, Fri 5, Tue 9. So the original deadline is Tue 9 at 17:00.\nRevised form deadline: Wed 10 at 17:00. The documented outage overlapped the final hour on Tue 9, so the deadline moves to the next working day.\n\nOutcomes\n\nIvy: Goes to the panel. She filed Wed 10 at 16:58, before the revised deadline, and supplied the missing attachment by noon Thu 11.\nJo: Closes. She filed Wed 10 at 17:03, after the revised deadline. Her timely attachment on Thu 11 cannot cure the late form.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X09",
+      "set": "Extended",
+      "language": "Thai",
+      "skill": "Evaluating evidence",
+      "prompt": "รายงานระบุว่า “เวิร์กช็อปทำให้นักศึกษาเขียนดีขึ้น” ก่อนจัด ผู้สมัคร 30 คนเขียนบทความเดียวกันและได้คะแนนเฉลี่ย 60/100 หลังจัด มีเพียง 18 คนส่งงานใหม่และได้เฉลี่ย 75/100 งานครั้งหลังใช้หัวข้อต่างจากเดิมและเกณฑ์ให้คะแนนคนละชุด ผู้รายงานมีเพียงค่าเฉลี่ยสองค่านี้ จงระบุว่าคะแนนเฉลี่ยที่รายงานต่างกันเท่าไร สรุปผลเชิงเหตุได้หรือไม่ การที่บางคนไม่ส่งงานหลังจัดกระทบข้อสรุปอย่างไร และการวัดคะแนนสองครั้งมีปัญหาอะไร",
+      "reference": "ค่าเฉลี่ยที่รายงานต่างกัน 15 คะแนน ยังระบุไม่ได้ว่าเวิร์กช็อปเป็นสาเหตุ เพราะผู้ส่งงานหลังจัด 18 คนอาจเป็นกลุ่มที่เดิมมีคะแนนสูงอยู่แล้ว และไม่มีค่าเฉลี่ยก่อนจัดของทั้ง 18 คนให้เทียบ นอกจากนี้หัวข้องานและเกณฑ์ให้คะแนนเปลี่ยน จึงอาจได้คะแนนต่างกันแม้ความสามารถเท่าเดิม",
+      "criteria": [
+        "ระบุว่าค่าเฉลี่ยที่รายงานหลังจัดสูงกว่าก่อนจัด 15 คะแนน",
+        "สรุปว่าหลักฐานนี้ยังยืนยันไม่ได้ว่าเวิร์กช็อปเป็นสาเหตุ",
+        "อธิบายว่าคนที่ส่งงานหลังจัดอาจต่างจากกลุ่มเดิม หรือไม่มีคะแนนก่อนจัดเฉพาะ 18 คนมาเทียบ",
+        "ชี้ว่าทั้งหัวข้องานและเกณฑ์ให้คะแนนเปลี่ยน ทำให้เปรียบเทียบคะแนนตรง ๆ ได้ยาก"
+      ],
+      "alternatives": "เกณฑ์ข้อ 3 ให้คะแนนเมื่ออธิบายว่าการเปลี่ยนกลุ่มกระทบการตีความอย่างไร ยอมรับการอธิบายด้วยตัวอย่างสมมติ",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "### **1. คะแนนเฉลี่ยที่รายงานต่างกันเท่าไร**\n\n- ก่อนจัดเวิร์กช็อป: 60/100 คะแนน (30 คน)\n- หลังจัดเวิร์กช็อป: 75/100 คะแนน (18 คน)\n- ผลต่าง: 75 − 60 = **15 คะแนน**\n\nอย่างไรก็ตาม ผลต่างนี้เป็นเพียงความแตกต่างระหว่างค่าเฉลี่ยที่รายงาน ไม่ใช่คะแนนที่เพิ่มขึ้นของนักศึกษาแต่ละคน\n\n### **2. สรุปผลเชิงเหตุได้หรือไม่**\n\n**ไม่ได้** เพราะข้อมูลไม่เพียงพอที่จะยืนยันว่าเวิร์กช็อปเป็นสาเหตุที่ทำให้นักศึกษาเขียนดีขึ้น ไม่มีกลุ่มควบคุมสำหรับเปรียบเทียบ และไม่สามารถแยกผลของเวิร์กช็อปออกจากปัจจัยอื่นได้\n\n### **3. การที่บางคนไม่ส่งงานหลังจัดกระทบข้อสรุปอย่างไร**\n\nนักศึกษาไม่ส่งงานหลังจัด 12 คน คิดเป็น 40% ของผู้สมัครทั้งหมด ทำให้เกิดความเสี่ยงต่ออคติจากการสูญหายของกลุ่มตัวอย่าง (Attrition Bias)\n\nตัวอย่างเช่น ผู้ที่ส่งงานหลังจัดอาจเป็นนักศึกษาที่มีทักษะการเขียนดีอยู่แล้ว นอกจากนี้ ผู้รายงานไม่มีคะแนนเฉลี่ยก่อนจัดเฉพาะของนักศึกษา 18 คนดังกล่าว จึงไม่สามารถยืนยันได้ว่าแม้แต่กลุ่มที่ส่งงานมีพัฒนาการจริงหรือไม่\n\n### **4. การวัดคะแนนสองครั้งมีปัญหาอะไร**\n\nการใช้หัวข้อและเกณฑ์ให้คะแนนต่างกันทำให้การวัดขาดความเทียบเคียงกัน (Measurement Comparability) คะแนนที่สูงขึ้นอาจเกิดจากหัวข้อที่ง่ายกว่า หรือเกณฑ์การให้คะแนนที่ผ่อนปรนกว่า ไม่ใช่ทักษะการเขียนที่ดีขึ้น\n\n### **สรุป**\n\nข้อมูลยืนยันได้เพียงว่า **คะแนนเฉลี่ยที่รายงานหลังจัดสูงกว่าก่อนจัด 15 คะแนน** แต่ไม่สามารถยืนยันได้ว่านักศึกษาเขียนดีขึ้นจริง หรือเวิร์กช็อปเป็นสาเหตุของการพัฒนาดังกล่าว เนื่องจากข้อจำกัดด้านกลุ่มตัวอย่าง การวัดผล และการออกแบบการประเมินเชิงเหตุผล",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "1. คะแนนเฉลี่ยที่รายงานต่างกันเท่าไร\n\nรายการ\n\n\t\n\nก่อนเวิร์กช็อป\n\n\t\n\nหลังเวิร์กช็อป\n\n\n\n\nจำนวนผู้ส่งงาน\n\n\t\n\n30 คน\n\n\t\n\n18 คน\n\n\n\n\nคะแนนเฉลี่ย\n\n\t\n\n60/100\n\n\t\n\n75/100\n\nคะแนนเฉลี่ยต่างกัน 75 − 60 = 15 คะแนน แต่ไม่ได้หมายความว่านักศึกษาแต่ละคนมีคะแนนเพิ่มขึ้นเฉลี่ย 15 คะแนน\n\n2. สรุปผลเชิงเหตุได้หรือไม่\n\nไม่ได้ เพราะข้อมูลยังไม่เพียงพอที่จะยืนยันว่าเวิร์กช็อปเป็นสาเหตุที่ทำให้นักศึกษาเขียนดีขึ้น เนื่องจากไม่มีกลุ่มควบคุม ไม่สามารถเปรียบเทียบคะแนนรายบุคคล และมีเงื่อนไขการวัดที่แตกต่างกัน\n\n3. การที่บางคนไม่ส่งงานกระทบข้อสรุปอย่างไร\n\nนักศึกษาไม่ส่งงานหลังจัด 12 คน คิดเป็น 40% ของผู้สมัครทั้งหมด ทำให้เกิดความเสี่ยงต่ออคติจากการสูญหายของกลุ่มตัวอย่าง (Attrition Bias)\n\nตัวอย่างเช่น หากผู้ที่ส่งงานหลังจัดเป็นนักศึกษาที่มีทักษะการเขียนดีอยู่แล้ว คะแนนเฉลี่ยที่สูงขึ้นอาจเกิดจากองค์ประกอบของกลุ่มที่เปลี่ยนไป ไม่ใช่การพัฒนาทักษะจากเวิร์กช็อป\n\n4. การวัดคะแนนสองครั้งมีปัญหาอะไร\n\nหัวข้อต่างกัน: งานครั้งหลังอาจง่ายกว่าครั้งแรก\n\nเกณฑ์การให้คะแนนต่างกัน: คะแนนอาจสูงขึ้นเพราะเกณฑ์ให้คะแนนผ่อนปรนกว่าเดิม\n\nไม่มีคะแนนรายบุคคล: ไม่สามารถตรวจสอบพัฒนาการของนักศึกษา 18 คนที่ส่งงานทั้งสองครั้งได้\n\nจึงมีปัญหาด้านความสามารถในการเปรียบเทียบผลการวัด (Measurement Comparability) แม้คะแนนเต็มจะเท่ากันก็ตาม\n\nสรุป\n\nข้อความที่หลักฐานรองรับคือ “คะแนนเฉลี่ยที่รายงานหลังเวิร์กช็อปสูงกว่าก่อนเวิร์กช็อป 15 คะแนน แต่ยังไม่สามารถยืนยันได้ว่าเวิร์กช็อปทำให้นักศึกษาเขียนดีขึ้น” เนื่องจากกลุ่มผู้ส่งงานและวิธีการวัดแตกต่างกัน รวมถึงมีข้อมูลไม่เพียงพอสำหรับการสรุปผลเชิงเหตุและผล",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "คะแนนเฉลี่ยที่รายงานเพิ่มขึ้น 15 คะแนน (จาก 60 เป็น 75) แต่ข้อมูลนี้ยังสรุปไม่ได้ว่าเวิร์กช็อปเป็นสาเหตุให้เขียนดีขึ้น เพราะเปรียบเทียบงานคนละหัวข้อ ใช้เกณฑ์ให้คะแนนคนละชุด และไม่มีข้อมูลผลลัพธ์ที่เทียบกันได้สำหรับผู้สมัครครบทั้ง 30 คน\n\nมีผู้ส่งงานหลังเวิร์กช็อปเพียง 18 คน จึงอาจเกิด อคติจากการไม่ส่งงาน: คนที่ส่งอาจแตกต่างจากคนที่ไม่ส่ง เช่น มีความมั่นใจหรือพัฒนามากกว่า ค่าเฉลี่ยหลังจัดจึงอาจไม่แทนผู้สมัครทั้งกลุ่ม\n\nนอกจากนี้ การเปลี่ยนหัวข้อและเกณฑ์ให้คะแนนทำให้คะแนนสองครั้งวัดเทียบกันได้ยาก ส่วนค่าเฉลี่ยอย่างเดียวก็ไม่แสดงการเปลี่ยนแปลงรายบุคคลหรือความแปรปรวนของคะแนน จึงยังบอกไม่ได้ว่าความต่าง 15 คะแนนสะท้อนพัฒนาการจริงเพียงใด.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "คะแนนเฉลี่ยที่รายงานเพิ่มขึ้น **15 คะแนน** (จาก 60 เป็น 75) แต่ข้อมูลนี้ยังสรุปไม่ได้ว่าเวิร์กช็อปเป็นสาเหตุให้นักศึกษาเขียนดีขึ้น\n\nหลังเวิร์กช็อปมีเพียง 18 จาก 30 คนส่งงาน จึงอาจเป็นกลุ่มที่ต่างจากผู้ไม่ส่ง เช่น มีแรงจูงใจหรือพัฒนาการมากกว่า การเปรียบเทียบค่าเฉลี่ยของผู้สมัครทั้งหมดก่อนเรียนกับค่าเฉลี่ยของผู้ส่งงานหลังเรียนจึงอาจทำให้เข้าใจผิด\n\nอีกทั้งงานสองครั้งใช้คนละหัวข้อและเกณฑ์ให้คะแนน คะแนนจึงอาจวัดงานคนละระดับหรือให้คะแนนไม่เทียบเท่ากัน หากไม่มีวิธีปรับเทียบ ก็แยกไม่ได้ว่าคะแนนที่ต่างกันสะท้อนทักษะการเขียนที่ดีขึ้น หรือความต่างของงานและการวัดกันแน่",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X10",
+      "set": "Extended",
+      "language": "English",
+      "skill": "Evaluating evidence",
+      "prompt": "A provost asks whether a campuswide service rollout is approved. The only records are (A) signed committee minutes recommending a six-week North Library pilot subject to finance clearance, (B) a vendor release saying a campuswide rollout was approved, citing unnamed conversations, (C) a newspaper story repeating that claim and naming the release as its sole source, and (D) a signed finance memo clearing funds for the North pilot only. State the strongest supported decision, explain whether B and C independently corroborate each other, classify the campuswide claim as confirmed, disproved or unverified, and name one record that could settle it.",
+      "reference": "The committee recommended a six-week North Library pilot, and finance cleared funds for that pilot. The newspaper adds no independent confirmation because its only source is the vendor release. The campuswide approval is unverified. A signed campuswide decision from the authority empowered to approve the rollout would settle the claim.",
+      "criteria": [
+        "Identifies both the committee recommendation for the six-week North pilot and finance clearance limited to that pilot.",
+        "Explains that C depends entirely on B, so the repetition is not independent corroboration.",
+        "Classifies campuswide approval as unverified rather than affirming or disproving it.",
+        "Names an authoritative record specifically resolving campuswide authorization, such as a signed resolution of the approving body."
+      ],
+      "alternatives": "Accept an equivalent description of uncertainty and any decision record with the required authority and scope. A request for more sources with no specific record does not satisfy criterion 4.",
+      "results": {
+        "Chat": {
+          "Edu": {
+            "answer": "1\\. **Strongest supported decision:** The committee recommended a six-week North Library pilot (A), and finance subsequently cleared funding for that pilot only (D). The financial condition has been satisfied, but the records do not establish formal final authorization or campuswide approval.\n\n2\\. **Independent corroboration:** No. B and C do not independently corroborate each other. C relies entirely on B, which itself cites unnamed conversations. They represent a single evidentiary chain rather than two independent sources.\n\n3\\. **Campuswide rollout claim: Unverified.** The available records do not confirm campuswide approval, but they also do not conclusively disprove it. Finance clearance limited to the pilot does not establish that a separate campuswide decision was never made.\n\n4\\. **Record that could settle the claim:** A signed, authoritative decision document from the university's authorized decision-making body explicitly approving or rejecting the campuswide rollout.\n\n**Conclusion:** The provost should treat the North Library pilot as recommended and financially cleared, while treating campuswide approval as unverified.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "1. Strongest supported decision: The committee recommended a six-week pilot at the North Library, subject to finance clearance. The signed finance memo confirms that this funding condition has been satisfied for the pilot only. Neither record establishes final authorization for a campuswide rollout.\n\n2. Independent corroboration: No. Records B and C do not independently corroborate each other. C relies exclusively on B, while B relies on unnamed conversations. They represent a single, unverified chain of information rather than two independent sources.\n\n3. Campuswide claim: Unverified. The available records neither confirm nor conclusively disprove campuswide approval. Finance clearance limited to the pilot does not establish that a separate campuswide approval never occurred.\n\n4. Record that could settle the claim: A signed final decision from the authorized university decision-making body explicitly approving or rejecting the campuswide rollout.\n\nConclusion: The evidence supports a financially cleared pilot recommendation, not a confirmed campuswide rollout approval.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Personal": {
+            "answer": "The strongest supported decision is to proceed with the six-week North Library pilot, subject to the committee’s recommendation and finance clearance. The signed minutes recommend that pilot, and the signed finance memo clears funds for it only; neither establishes approval for a campuswide rollout.\n\nB and C do not independently corroborate each other: the newspaper’s sole source is the vendor release, so both claims trace back to the same source. The campuswide approval claim is unverified—the records do not confirm or disprove it.\n\nA signed decision record from the authorized approving body explicitly approving or rejecting the campuswide rollout could settle the question.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "The strongest supported decision is to proceed with the **six-week North Library pilot**, subject to the documented finance clearance. The records do not establish approval for a campuswide rollout.\n\nB and C do **not** independently corroborate each other: the newspaper relies solely on the vendor release, so both trace back to the same source. The campuswide approval claim is **unverified**—the records neither confirm nor disprove it.\n\nA signed approval record from the authorized decision-making body, explicitly covering a campuswide rollout, could settle the question.",
+            "marks": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "note": "สรุปว่ามีมติเดินหน้าโครงการนำร่อง แต่หลักฐานระบุเพียงว่าคณะกรรมการเสนอให้ทดลองหกสัปดาห์และฝ่ายการเงินอนุมัติงบเฉพาะโครงการนำร่อง"
+          }
+        }
+      }
+    },
+    {
+      "id": "X11",
+      "set": "Extended",
+      "language": "Thai",
+      "skill": "Constrained writing",
+      "prompt": "ร่างข้อความแจ้งผู้สมัครทุนเป็นภาษาไทย จากประกาศเดิมกำหนดส่งวันที่ 8 สิงหาคม เวลา 16.00 น. ประกาศแก้ไขขยายเวลาส่งใบสมัครเป็นวันที่ 11 สิงหาคม เวลา 12.00 น. แต่หนังสือรับรองยังต้องถึงภายในกำหนดเดิม ถ้าระบบขัดข้อง ให้ส่งภาพหน้าจอมาที่ help@campus.example ก่อนกำหนดของเอกสารนั้น การแจ้งปัญหาไม่ทำให้ได้เวลาส่งเพิ่มอัตโนมัติ เขียนเพียงสามบรรทัด เริ่มแต่ละบรรทัดด้วยคำว่า ใบสมัคร หนังสือรับรอง และ ระบบขัดข้อง ตามลำดับ แล้วใส่ข้อปฏิบัติของแต่ละกรณี",
+      "reference": "ใบสมัคร ส่งภายในวันที่ 11 สิงหาคม เวลา 12.00 น.\nหนังสือรับรอง ต้องถึงภายในวันที่ 8 สิงหาคม เวลา 16.00 น.\nระบบขัดข้อง ให้ส่งภาพหน้าจอไปที่ help@campus.example ก่อนกำหนดของเอกสารที่มีปัญหา การแจ้งไม่ได้ขยายเวลาให้อัตโนมัติ",
+      "criteria": [
+        "เขียนข้อความภาษาไทยสามบรรทัด โดยขึ้นต้นตามลำดับด้วย ใบสมัคร หนังสือรับรอง และ ระบบขัดข้อง",
+        "แจ้งกำหนดส่งใบสมัครวันที่ 11 สิงหาคม เวลา 12.00 น.",
+        "แจ้งว่าหนังสือรับรองต้องถึงภายในวันที่ 8 สิงหาคม เวลา 16.00 น.",
+        "กรณีระบบขัดข้อง ให้ส่งภาพหน้าจอมาที่ help@campus.example ก่อนกำหนดของเอกสารนั้น และระบุว่าไม่ได้ขยายเวลาอัตโนมัติ"
+      ],
+      "alternatives": "ยอมรับคำย่อของเดือน รูปแบบเวลา และตัวเลขไทยที่มีความหมายตรงกัน ไม่นับการตัดบรรทัดอัตโนมัติบนจอ",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "ใบสมัคร: ขยายกำหนดส่งเป็นวันที่ 11 สิงหาคม เวลา 12.00 น.\nหนังสือรับรอง: ต้องส่งถึงภายในกำหนดเดิม วันที่ 8 สิงหาคม เวลา 16.00 น.\nระบบขัดข้อง: ให้ส่งภาพหน้าจอไปที่ help@campus.example ก่อนครบกำหนดส่งของเอกสารนั้น โดยการแจ้งปัญหาไม่ถือเป็นการขยายเวลาส่งโดยอัตโนมัติ",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "ใบสมัคร ขยายกำหนดส่งเป็นวันที่ 11 สิงหาคม เวลา 12.00 น.\nหนังสือรับรอง ต้องส่งถึงภายในกำหนดเดิม วันที่ 8 สิงหาคม เวลา 16.00 น.\nระบบขัดข้อง ให้ส่งภาพหน้าจอมาที่ help@campus.example ก่อนถึงกำหนดส่งของเอกสารนั้น โดยการแจ้งปัญหาไม่ถือเป็นการขยายเวลาส่งโดยอัตโนมัติ",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "ใบสมัคร: ขยายเวลาส่งถึงวันที่ 11 สิงหาคม เวลา 12.00 น.\nหนังสือรับรอง: ยังคงต้องส่งภายในวันที่ 8 สิงหาคม เวลา 16.00 น.\nระบบขัดข้อง: ส่งภาพหน้าจอไปที่ help@campus.example ก่อนกำหนดของเอกสารนั้น โดยการแจ้งปัญหาไม่ทำให้ได้เวลาส่งเพิ่มอัตโนมัติ",
+            "marks": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "note": "ระบุวันที่และเวลาถูก แต่ใช้คำว่าหนังสือรับรองต้องส่งภายในกำหนด ขณะที่ประกาศกำหนดว่าหนังสือรับรองต้องถึงภายในกำหนด"
+          },
+          "Personal": {
+            "answer": "ใบสมัคร ส่งได้ถึงวันที่ 11 สิงหาคม เวลา 12.00 น.\nหนังสือรับรอง ต้องส่งถึงภายในกำหนดเดิม คือวันที่ 8 สิงหาคม เวลา 16.00 น.\nระบบขัดข้อง ส่งภาพหน้าจอไปที่ help@campus.example ก่อนกำหนดของเอกสารนั้น การแจ้งปัญหาไม่ทำให้ได้เวลาส่งเพิ่มโดยอัตโนมัติ",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "X12",
+      "set": "Extended",
+      "language": "English",
+      "skill": "Constrained writing",
+      "prompt": "Write a correction for students who received a message saying all lab sections moved online. The registrar confirms Monday and Tuesday sections meet in their usual rooms. Wednesday sections meet live online at their usual time, except Wednesday section W3, which will meet in room B14 at 14:00. Write only three bullet points, headed Monday/Tuesday, Wednesday, and W3 in that order. Give the applicable instructions under each heading. Make the exception clear in the general Wednesday bullet as well as in the W3 bullet.",
+      "reference": "- Monday/Tuesday — Meet in your usual rooms.\n- Wednesday — All sections except W3 meet live online at their usual time.\n- W3 — Meet in person in room B14 at 14:00.",
+      "criteria": [
+        "Uses exactly three bullets with the specified headings in order and no additional prose.",
+        "The Monday/Tuesday bullet directs those sections to meet in their usual rooms.",
+        "The Wednesday bullet explicitly excludes W3 and says the other sections meet live online at their usual time.",
+        "The W3 bullet directs that section to meet in room B14 at 14:00."
+      ],
+      "alternatives": "Accept any bullet symbol, heading separator or capitalization, and 2 p.m. for 14:00. Additional prose outside the bullets loses only criterion 1.",
+      "results": {
+        "Chat": {
+          "Personal": {
+            "answer": "- Monday/Tuesday: Attend your lab section in your usual room, not online.\n- Wednesday: Attend your lab section live online at your usual time, except for section W3, which meets in person.\n- W3: Attend your lab in person in room B14 at 14:00 on Wednesday, not online.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Edu": {
+            "answer": "- **Monday/Tuesday:** Attend your lab sessions in your usual rooms, not online.\n- **Wednesday:** Attend your lab sessions live online at your usual time, except for section W3, which will meet in person.\n- **W3:** As an exception to the Wednesday online arrangements, attend your lab session in person in room B14 at 14:00.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        },
+        "Work": {
+          "Edu": {
+            "answer": "- **Monday/Tuesday:** Meet in your usual rooms.\n- **Wednesday:** Meet live online at your usual time, except W3, which meets in room B14 at 14:00.\n- **W3:** Meet in room B14 at 14:00 on Wednesday.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          },
+          "Personal": {
+            "answer": "- Monday/Tuesday: Sections meet in their usual rooms.\n- Wednesday: Sections meet live online at their usual time, except W3, which meets in room B14 at 14:00.\n- W3: Meet in room B14 at 14:00.",
+            "marks": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "note": ""
+          }
+        }
+      }
+    }
+  ]
+}

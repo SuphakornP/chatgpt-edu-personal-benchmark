@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ChatGPT Edu vs Personal — ผลทดสอบ 24 ข้อ</title>
+  <meta name="description" content="เทียบคะแนนและอ่านคำตอบจริง 96 คำตอบของ ChatGPT Edu และ Personal ในโหมด Chat และ Work จากโจทย์ 24 ข้อ">
+  <meta name="theme-color" content="#153c38">
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./evidence.css">
+  <script type="module" src="./dashboard.js"></script>
+</head>
+<body>
+  <a class="skip" href="#questions">ไปที่ผลรายข้อ</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#overview"><img src="./mark.svg" alt="" width="30" height="30">ผลทดสอบ ChatGPT</a>
+      <nav aria-label="เมนูหลัก"><a href="#overview" aria-current="location">ภาพรวม</a><a href="#questions">ผลรายข้อ</a><a href="#method">วิธีทดสอบ</a></nav>
+    </div>
+  </header>
+  <main id="overview">
+    <div class="intro"><div class="wrap intro-inner">
+      <div class="intro-copy">
+        <div class="dateline"><time datetime="2026-11-30">30 พฤศจิกายน 2569</time><span>24 โจทย์</span><span>96 คำตอบ</span></div>
+        <h1 lang="en">ChatGPT Edu <i>vs</i> Personal</h1>
+        <p>Chat ได้คะแนนเต็มเท่ากันทั้ง 24 ข้อ ส่วน Work ฝั่ง Edu นำในชุด Core และฝั่ง Personal นำในชุด Extended</p>
+      </div>
+      <figure class="pair-map" aria-label="จำนวนข้อที่ได้คะแนนเท่ากัน"><div class="pair-number"><strong id="tie-count">42</strong><span>/ 48</span></div>
+        <figcaption>คู่ที่ Edu และ Personal ได้คะแนนเท่ากัน</figcaption>
+        <div class="matrix" id="matrix"></div>
+        <div class="matrix-key"><span><b class="square tie"></b>เสมอ</span><span><b class="square edu"></b>Edu สูงกว่า</span><span><b class="square personal"></b>Personal สูงกว่า</span></div>
+      </figure>
+    </div></div>
+    <div class="wrap">
+      <section class="overview-section" aria-labelledby="compare-title">
+        <div class="section-top"><div><h2 id="compare-title">คะแนนรวมรายชุด</h2><p>ชุดละ 12 ข้อ ข้อละ 4 คะแนน · เลือกชุดในกราฟเพื่อดูผลรายข้อ</p></div>
+          <div class="legend"><span><b class="square edu"></b>Edu</span><span><b class="square personal"></b>Personal</span></div></div>
+        <div class="charts" id="charts"></div>
+      </section>
+      <section class="evidence-teaser" aria-label="ตัวอย่างข้อที่คะแนนต่างกัน">
+        <div class="teaser-id">X03 <span>Work</span></div>
+        <p><strong>โจทย์จัดเวรเดียวกัน ผิดคนละจุด</strong><span>Edu นับตกไปหนึ่งตาราง ส่วน Personal นับตารางที่จัดเวรผิดเงื่อนไขเพิ่มมาหนึ่งตาราง</span></p>
+        <button type="button" id="demo">เทียบคำตอบ X03</button>
+      </section>
+      <section id="questions" aria-labelledby="questions-title">
+        <div class="section-top"><div><h2 id="questions-title">ผลรายข้อ</h2><p>เปิดแต่ละข้อเพื่อเทียบคำตอบจริงและเกณฑ์ที่ใช้ให้คะแนน</p></div></div>
+        <div class="filters">
+          <div class="filter-group" role="group" aria-label="โหมด"><span class="filter-label">โหมด</span><div class="segments" id="mode-controls"><button type="button" data-mode="Chat" aria-pressed="false">Chat</button><button type="button" data-mode="Work" aria-pressed="true">Work</button></div></div>
+          <label class="filter-group"><span class="filter-label">ชุดโจทย์</span><select id="set"><option value="All">ทุกชุด</option><option>Core</option><option>Extended</option></select></label>
+          <label class="difference-control"><input type="checkbox" id="different"><span>เฉพาะข้อที่คะแนนต่างกัน</span></label>
+          <span class="question-count" id="count" aria-live="polite"></span>
+        </div>
+        <div class="questions-frame">
+          <table class="questions-table"><thead><tr><th scope="col">ข้อ</th><th scope="col">โจทย์และทักษะ</th><th scope="col" class="scorehead edu-text">Edu <small>/4</small></th><th scope="col" class="scorehead personal-text">Personal <small>/4</small></th><th scope="col" class="row-icon"><span class="sr">เปิดคำตอบ</span></th></tr></thead><tbody id="rows"></tbody></table>
+          <p class="empty" id="empty" hidden>ทุกข้อที่ตรงกับตัวกรองได้คะแนนเท่ากัน <button type="button" id="reset-diff">แสดงข้อที่เสมอด้วย</button></p>
+        </div>
+      </section>
+      <section id="method" aria-labelledby="method-title">
+        <div class="section-top"><div><h2 id="method-title">วิธีทดสอบและข้อจำกัด</h2><p>เก็บคำตอบเมื่อวันที่ 30 พฤศจิกายน 2569 ตามเวลาไทย</p></div></div>
+        <div class="method-grid">
+          <div><h3>คำถามเดียวกันทั้งสองบัญชี</h3><p>ทดสอบ Edu บน Brave และ Personal บน Chrome ด้วยโจทย์ Core และ Extended ชุดละ 12 ข้อ แบ่งเป็นภาษาไทย 6 ข้อและอังกฤษ 6 ข้อ เปิดบทสนทนาใหม่และเก็บคำตอบแรกทุกครั้ง ทั้งสองบัญชีใช้ Chat 6.2 Instant และ Work GPT-6 Luna ระดับ Light โดยปิด Fast ในโหมด Work</p></div>
+          <div><h3>ตรวจคะแนนแบบปิดชื่อ</h3><p>ผู้ตรวจเห็นรหัสคำตอบโดยไม่เห็นบัญชีหรือโหมด ให้ 1 คะแนนต่อเกณฑ์ที่ทำได้ รวม 4 คะแนนต่อข้อ จากนั้นจึงจับคู่คำตอบภายในโหมด โมเดล และระดับการคิดเดียวกัน</p></div>
+          <div><h3>ขอบเขตของข้อสรุป</h3><p>ใช้หนึ่งบัญชีต่อแผนและรันหนึ่งครั้งต่อเงื่อนไข ผลจึงอธิบายสองบัญชีนี้ในชุดโจทย์และการตั้งค่าที่ระบุ ความสม่ำเสมอของผลต้องอาศัยการทดสอบซ้ำ</p></div>
+        </div>
+      </section>
+    </div>
+    <p id="error" role="alert" hidden>โหลดข้อมูลไม่สำเร็จ กรุณาลองโหลดหน้าเว็บอีกครั้ง</p>
+    <noscript><p>เปิด JavaScript เพื่อดูกราฟและคำตอบรายข้อ</p></noscript>
+  </main>
+</body></html>
