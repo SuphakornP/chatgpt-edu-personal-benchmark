@@ -1,0 +1,12 @@
+# Local hosting configuration and build output
+.openai/
+/dist/
+
+# Local configuration and macOS metadata
+.env
+.env.*
+.DS_Store
+
+# Private benchmark workbooks
+*.xlsx
+*.xlsm
